@@ -1,0 +1,54 @@
+---
+apiVersion: v1
+items:
+- apiVersion: v1
+  kind: Endpoints
+  metadata:
+    creationTimestamp: "2026-11-25T23:37:13Z"
+    labels:
+      endpoints.kubernetes.io/managed-by: endpoint-controller
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:metadata:
+          f:labels:
+            .: {}
+            f:endpoints.kubernetes.io/managed-by: {}
+        f:subsets: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:36Z"
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15203678"
+    uid: c8b09f25-b98d-4490-a495-31f2d7e103bf
+  subsets:
+  - addresses:
+    - ip: 10.128.0.153
+      nodeName: cluster-riopomba
+      targetRef:
+        kind: Pod
+        name: vitrine-7cbb76cc4b-j8ss4
+        namespace: danilusilva-dev
+        uid: 2260ea46-50da-49df-9961-08bacc95b465
+    - ip: 10.128.0.156
+      nodeName: cluster-riopomba
+      targetRef:
+        kind: Pod
+        name: vitrine-7cbb76cc4b-gplgs
+        namespace: danilusilva-dev
+        uid: cac87654-de4c-4666-8ee8-23692b4b5466
+    - ip: 10.128.0.157
+      nodeName: cluster-riopomba
+      targetRef:
+        kind: Pod
+        name: vitrine-7cbb76cc4b-45tdv
+        namespace: danilusilva-dev
+        uid: 6324104a-191d-434d-9d3c-75a412b9017b
+    ports:
+    - port: 8080
+      protocol: TCP
+kind: EndpointsList
+metadata:
+  resourceVersion: "15206585"

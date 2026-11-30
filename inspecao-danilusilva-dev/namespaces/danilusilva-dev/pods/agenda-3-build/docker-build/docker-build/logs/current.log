@@ -1,0 +1,38 @@
+2026-11-25T23:29:59.656597500Z time="2026-11-25T23:29:59Z" level=info msg="Not using native diff for overlay, this may cause degraded performance for building images: kernel has CONFIG_OVERLAY_FS_REDIRECT_DIR enabled"
+2026-11-25T23:29:59.657908600Z I1125 23:29:59.657844       1 defaults.go:112] Defaulting to storage driver "overlay" with options [mountopt=metacopy=on].
+2026-11-25T23:29:59.677361800Z Caching blobs under "/var/cache/blobs".
+2026-11-25T23:29:59.688441900Z 
+2026-11-25T23:29:59.688441900Z Pulling image registry.access.redhat.com/ubi9/nginx-126 ...
+2026-11-25T23:29:59.701185300Z Trying to pull registry.access.redhat.com/ubi9/nginx-126:latest...
+2026-11-25T23:30:01.086071800Z Getting image source signatures
+2026-11-25T23:30:01.086071800Z Copying blob sha256:5cdc9fa5b40d03513c0355a26a67272e73da6da4995315d5c739eea66ff30fcd
+2026-11-25T23:30:01.093042100Z Copying blob sha256:99ec3bd342c670e074fd170c036c3aadf5f80aaa17080cedc6a468210f2bf3c4
+2026-11-25T23:30:01.093042100Z Copying blob sha256:b02847f919c7ce0b8e2fdf6867f5ecf39e26c2ab8695b373d65c2aa0b1eb7288
+2026-11-25T23:30:17.036600100Z Copying config sha256:98b747822c3127a77e29bfa421c134e396dd9d8d78e8dd08a71f6e30ce27eb16
+2026-11-25T23:30:17.045340000Z Writing manifest to image destination
+2026-11-25T23:30:17.091674600Z Adding transient rw bind mount for /run/secrets/rhsm
+2026-11-25T23:30:17.094070900Z STEP 1/6: FROM registry.access.redhat.com/ubi9/nginx-126
+2026-11-25T23:30:17.123100500Z STEP 2/6: COPY index.html /opt/app-root/src/index.html
+2026-11-25T23:30:19.671106700Z --> 7fcfaa81e662
+2026-11-25T23:30:19.686224500Z STEP 3/6: EXPOSE 8080
+2026-11-25T23:30:19.812314900Z --> e8d588f1c04e
+2026-11-25T23:30:19.829202800Z STEP 4/6: CMD ["nginx","-g","daemon off;"]
+2026-11-25T23:30:19.933022500Z --> b8624e195ee4
+2026-11-25T23:30:19.949481200Z STEP 5/6: ENV "OPENSHIFT_BUILD_NAME"="agenda-3" "OPENSHIFT_BUILD_NAMESPACE"="danilusilva-dev" "OPENSHIFT_BUILD_SOURCE"="https://github.com/danilusilva/lab3-openshift-app.git" "OPENSHIFT_BUILD_COMMIT"="392a235366e78ccd286afc317a82c5eaaac2176e"
+2026-11-25T23:30:20.050454200Z --> e3bcaf0827e6
+2026-11-25T23:30:20.066335100Z STEP 6/6: LABEL "io.openshift.build.commit.author"="Pedro Ximenes <phximenes@gmail.com>" "io.openshift.build.commit.date"="Sun Nov 22 04:03:03 2026 -0300" "io.openshift.build.commit.id"="392a235366e78ccd286afc317a82c5eaaac2176e" "io.openshift.build.commit.message"="Material de partida do laboratório final" "io.openshift.build.commit.ref"="main" "io.openshift.build.name"="agenda-3" "io.openshift.build.namespace"="danilusilva-dev" "io.openshift.build.source-context-dir"="/" "io.openshift.build.source-location"="https://github.com/danilusilva/lab3-openshift-app.git"
+2026-11-25T23:30:20.131350900Z COMMIT temp.builder.openshift.io/danilusilva-dev/agenda-3:feabf65f
+2026-11-25T23:30:20.172041200Z --> 6bff3da4bc23
+2026-11-25T23:30:20.172325000Z Successfully tagged temp.builder.openshift.io/danilusilva-dev/agenda-3:feabf65f
+2026-11-25T23:30:20.279408800Z 6bff3da4bc23f0f01beca6a14ddeec41599e16d75ef56de0e35aaf616261e740
+2026-11-25T23:30:20.293608500Z 
+2026-11-25T23:30:20.293608500Z Pushing image image-registry.openshift-image-registry.svc:5000/danilusilva-dev/agenda:v1 ...
+2026-11-25T23:30:20.301273500Z Getting image source signatures
+2026-11-25T23:30:20.302163400Z Copying blob sha256:b015a70f88bf80b98a5a1174f0c8ef8ca3b297d010e1bf33d9ae00d84b494d2f
+2026-11-25T23:30:20.302163400Z Copying blob sha256:99ec3bd342c670e074fd170c036c3aadf5f80aaa17080cedc6a468210f2bf3c4
+2026-11-25T23:30:20.302208600Z Copying blob sha256:b02847f919c7ce0b8e2fdf6867f5ecf39e26c2ab8695b373d65c2aa0b1eb7288
+2026-11-25T23:30:20.302317400Z Copying blob sha256:5cdc9fa5b40d03513c0355a26a67272e73da6da4995315d5c739eea66ff30fcd
+2026-11-25T23:30:20.481790600Z Copying config sha256:6bff3da4bc23f0f01beca6a14ddeec41599e16d75ef56de0e35aaf616261e740
+2026-11-25T23:30:20.571365100Z Writing manifest to image destination
+2026-11-25T23:30:20.624405400Z Successfully pushed image-registry.openshift-image-registry.svc:5000/danilusilva-dev/agenda@sha256:b6e08a4e1b7520936e7f4a08a98ecec01f14bfaff68d01092c39715fe06017ff
+2026-11-25T23:30:20.659359400Z Push successful

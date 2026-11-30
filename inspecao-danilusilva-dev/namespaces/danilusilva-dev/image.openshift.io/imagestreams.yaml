@@ -1,0 +1,31 @@
+---
+apiVersion: image.openshift.io/v1
+items:
+- apiVersion: image.openshift.io/v1
+  kind: ImageStream
+  metadata:
+    creationTimestamp: "2026-11-25T23:22:28Z"
+    generation: 1
+    name: agenda
+    namespace: danilusilva-dev
+    resourceVersion: "14536660"
+    uid: fea38bd6-9773-4ead-8930-d3cb1a7baa5f
+  spec:
+    lookupPolicy:
+      local: false
+  status:
+    dockerImageRepository: image-registry.openshift-image-registry.svc:5000/danilusilva-dev/agenda
+    tags:
+    - items:
+      - created: "2026-11-25T23:30:20Z"
+        dockerImageReference: image-registry.openshift-image-registry.svc:5000/danilusilva-dev/agenda@sha256:b6e08a4e1b7520936e7f4a08a98ecec01f14bfaff68d01092c39715fe06017ff
+        generation: 1
+        image: sha256:b6e08a4e1b7520936e7f4a08a98ecec01f14bfaff68d01092c39715fe06017ff
+      - created: "2026-11-25T23:23:03Z"
+        dockerImageReference: image-registry.openshift-image-registry.svc:5000/danilusilva-dev/agenda@sha256:202ea0f02ba1cd596c77c9652090273fb7a87ccf3db1ac43fdd73077441b5e2b
+        generation: 1
+        image: sha256:202ea0f02ba1cd596c77c9652090273fb7a87ccf3db1ac43fdd73077441b5e2b
+      tag: v1
+kind: ImageStreamList
+metadata:
+  resourceVersion: "15206585"

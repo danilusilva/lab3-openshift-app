@@ -1,0 +1,3892 @@
+---
+apiVersion: v1
+items:
+- apiVersion: v1
+  count: 261
+  eventTime: null
+  firstTimestamp: "2026-11-25T23:53:40Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-54ff7566c6-btrdc
+    namespace: danilusilva-dev
+    resourceVersion: "14550271"
+    uid: 2af73c79-18b6-4427-8b57-47b16972766f
+  kind: Event
+  lastTimestamp: "2026-11-26T21:52:36Z"
+  message: Pulling image "registry.access.redhat.com/ubi9/httpd-24:latest"
+  metadata:
+    creationTimestamp: "2026-11-25T23:53:40Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:52:36Z"
+    name: vitrine-54ff7566c6-btrdc.18eb6ee8401fe99c
+    namespace: danilusilva-dev
+    resourceVersion: "15197611"
+    uid: 936241b6-65c8-4612-b722-2083e108e038
+  reason: Pulling
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1153
+  eventTime: null
+  firstTimestamp: "2026-11-25T23:53:46Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-54ff7566c6-btrdc
+    namespace: danilusilva-dev
+    resourceVersion: "14550271"
+    uid: 2af73c79-18b6-4427-8b57-47b16972766f
+  kind: Event
+  lastTimestamp: "2026-11-26T21:54:07Z"
+  message: Back-off restarting failed container vitrine in pod vitrine-54ff7566c6-btrdc_danilusilva-dev(2af73c79-18b6-4427-8b57-47b16972766f)
+  metadata:
+    creationTimestamp: "2026-11-25T23:53:46Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:54:07Z"
+    name: vitrine-54ff7566c6-btrdc.18eb6ee9a7445418
+    namespace: danilusilva-dev
+    resourceVersion: "15198351"
+    uid: 3f5764a2-0b15-40cf-8d6f-84a2e470b288
+  reason: BackOff
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Warning
+- apiVersion: v1
+  count: 232
+  eventTime: null
+  firstTimestamp: "2026-11-26T00:15:24Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-54ff7566c6-btrdc
+    namespace: danilusilva-dev
+    resourceVersion: "14550271"
+    uid: 2af73c79-18b6-4427-8b57-47b16972766f
+  kind: Event
+  lastTimestamp: "2026-11-26T20:33:45Z"
+  message: '(combined from similar events): Successfully pulled image "registry.access.redhat.com/ubi9/httpd-24:latest"
+    in 2.064s (2.065s including waiting). Image size: 309686553 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T01:53:54Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T20:33:45Z"
+    name: vitrine-54ff7566c6-btrdc.18eb7017d1ce9408
+    namespace: danilusilva-dev
+    resourceVersion: "15157728"
+    uid: c1b988d9-5044-4501-b557-c0281584e8f4
+  reason: Pulled
+  reportingComponent: ""
+  reportingInstance: ""
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 263
+  eventTime: null
+  firstTimestamp: "2026-11-25T23:53:26Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-54ff7566c6-w4rzx
+    namespace: danilusilva-dev
+    resourceVersion: "14550129"
+    uid: b9907f89-148d-4c21-920b-06045c92a428
+  kind: Event
+  lastTimestamp: "2026-11-26T21:55:10Z"
+  message: Pulling image "registry.access.redhat.com/ubi9/httpd-24:latest"
+  metadata:
+    creationTimestamp: "2026-11-25T23:53:26Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:55:10Z"
+    name: vitrine-54ff7566c6-w4rzx.18eb6ee4f38ca21c
+    namespace: danilusilva-dev
+    resourceVersion: "15198880"
+    uid: b5a0ee84-948d-4ad1-9a8c-77381b3b8cb5
+  reason: Pulling
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1150
+  eventTime: null
+  firstTimestamp: "2026-11-25T23:53:30Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-54ff7566c6-w4rzx
+    namespace: danilusilva-dev
+    resourceVersion: "14550129"
+    uid: b9907f89-148d-4c21-920b-06045c92a428
+  kind: Event
+  lastTimestamp: "2026-11-26T21:53:38Z"
+  message: Back-off restarting failed container vitrine in pod vitrine-54ff7566c6-w4rzx_danilusilva-dev(b9907f89-148d-4c21-920b-06045c92a428)
+  metadata:
+    creationTimestamp: "2026-11-25T23:53:30Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:53:38Z"
+    name: vitrine-54ff7566c6-w4rzx.18eb6ee605afd968
+    namespace: danilusilva-dev
+    resourceVersion: "15198119"
+    uid: 2cb4ac8f-b04b-4d98-a48a-ff2ca0c928f1
+  reason: BackOff
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Warning
+- apiVersion: v1
+  count: 239
+  eventTime: null
+  firstTimestamp: "2026-11-26T00:14:44Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-54ff7566c6-w4rzx
+    namespace: danilusilva-dev
+    resourceVersion: "14550129"
+    uid: b9907f89-148d-4c21-920b-06045c92a428
+  kind: Event
+  lastTimestamp: "2026-11-26T21:03:27Z"
+  message: '(combined from similar events): Successfully pulled image "registry.access.redhat.com/ubi9/httpd-24:latest"
+    in 2.382s (2.382s including waiting). Image size: 309686553 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T01:38:26Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:03:27Z"
+    name: vitrine-54ff7566c6-w4rzx.18eb700e8de2cad8
+    namespace: danilusilva-dev
+    resourceVersion: "15172972"
+    uid: 098df63f-7f2f-467d-b803-5475fd635c8c
+  reason: Pulled
+  reportingComponent: ""
+  reportingInstance: ""
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:55Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-54ff7566c6
+    namespace: danilusilva-dev
+    resourceVersion: "15199769"
+    uid: 28a33303-b45a-420e-96af-182f20add5b8
+  kind: Event
+  lastTimestamp: "2026-11-26T21:56:55Z"
+  message: 'Deleted pod: vitrine-54ff7566c6-w4rzx'
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:55Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T21:56:55Z"
+    name: vitrine-54ff7566c6.18ebb71df65b6894
+    namespace: danilusilva-dev
+    resourceVersion: "15199774"
+    uid: aaca0fe9-6cff-4211-9e58-7adad0cd27eb
+  reason: SuccessfulDelete
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:59Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-54ff7566c6
+    namespace: danilusilva-dev
+    resourceVersion: "15199838"
+    uid: 28a33303-b45a-420e-96af-182f20add5b8
+  kind: Event
+  lastTimestamp: "2026-11-26T21:56:59Z"
+  message: 'Deleted pod: vitrine-54ff7566c6-btrdc'
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:59Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T21:56:59Z"
+    name: vitrine-54ff7566c6.18ebb71ee922a68c
+    namespace: danilusilva-dev
+    resourceVersion: "15199845"
+    uid: 86644449-f20d-4775-9fec-609a5f42e2a1
+  reason: SuccessfulDelete
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- action: Binding
+  apiVersion: v1
+  eventTime: "2026-11-26T21:56:55.814109Z"
+  firstTimestamp: null
+  involvedObject:
+    apiVersion: v1
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199781"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: null
+  message: Successfully assigned danilusilva-dev/vitrine-58487f9c55-mpzz2 to cluster-riopomba
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:55Z"
+    managedFields:
+    - apiVersion: events.k8s.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:action: {}
+        f:eventTime: {}
+        f:note: {}
+        f:reason: {}
+        f:regarding: {}
+        f:reportingController: {}
+        f:reportingInstance: {}
+        f:type: {}
+      manager: kube-scheduler
+      operation: Update
+      time: "2026-11-26T21:56:55Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb71dfa0943d0
+    namespace: danilusilva-dev
+    resourceVersion: "15199789"
+    uid: 35afc037-70fc-448b-bf9a-a05e83b5203e
+  reason: Scheduled
+  reportingComponent: default-scheduler
+  reportingInstance: default-scheduler-cluster-riopomba
+  source: {}
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:57Z"
+  involvedObject:
+    apiVersion: v1
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199794"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T21:56:57Z"
+  message: Add eth0 [10.128.0.143/23] from ovn-kubernetes
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:57Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: multus-daemon
+      operation: Update
+      time: "2026-11-26T21:56:57Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb71e492ecc8c
+    namespace: danilusilva-dev
+    resourceVersion: "15199812"
+    uid: bef985f0-73fe-4a40-a46a-fa11b77bf915
+  reason: AddedInterface
+  reportingComponent: multus
+  reportingInstance: ""
+  source:
+    component: multus
+  type: Normal
+- apiVersion: v1
+  count: 7
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:57Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T22:02:30Z"
+  message: Pulling image "registry.access.redhat.com/ubi9/nginx-126:latest"
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:57Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:02:30Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb71e4dfcabd0
+    namespace: danilusilva-dev
+    resourceVersion: "15202813"
+    uid: 9105bd60-be81-4f16-a207-e0435669bd58
+  reason: Pulling
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:59Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T21:56:59Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.853s (1.853s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:59Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:56:59Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb71ebc7a7ee8
+    namespace: danilusilva-dev
+    resourceVersion: "15199825"
+    uid: 731aa47d-bd68-41d2-8020-927989f9a3a1
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 6
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:59Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T21:59:49Z"
+  message: Container created
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:59Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:59:49Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb71eda3990b8
+    namespace: danilusilva-dev
+    resourceVersion: "15201447"
+    uid: bc83db7a-0fdc-4ec2-bfed-72da1786198e
+  reason: Created
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 6
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:59Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T21:59:49Z"
+  message: Container started
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:59Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:59:49Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb71edd3ed624
+    namespace: danilusilva-dev
+    resourceVersion: "15201450"
+    uid: c8bcca58-e841-49b8-80a8-e73db2fc1dd8
+  reason: Started
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:02Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T21:57:02Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.546s (1.546s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:02Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:57:02Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb71f898acc08
+    namespace: danilusilva-dev
+    resourceVersion: "15199902"
+    uid: 328db520-0734-436f-9513-6ebe3cde4e90
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 10
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:02Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T22:02:33Z"
+  message: Back-off restarting failed container vitrine in pod vitrine-58487f9c55-mpzz2_danilusilva-dev(942c9e77-b36a-4216-8149-309ff2cd0366)
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:02Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:02:33Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb71fa17b5328
+    namespace: danilusilva-dev
+    resourceVersion: "15202841"
+    uid: 2e169ce1-7e32-48f2-bec4-29dabbdc2523
+  reason: BackOff
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Warning
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:18Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T21:57:18Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.537s (1.537s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:18Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:57:18Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb72337b61f28
+    namespace: danilusilva-dev
+    resourceVersion: "15200063"
+    uid: 9e98d3dd-a948-49bf-8857-474130197c89
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:41Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T21:57:41Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.452s (1.452s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:41Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:57:41Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb7288d9e1508
+    namespace: danilusilva-dev
+    resourceVersion: "15200260"
+    uid: d458b1a5-2b5e-4712-880c-aaf3806122f8
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:58:26Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T21:58:26Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.888s (1.888s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:58:26Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:58:26Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb73321e65630
+    namespace: danilusilva-dev
+    resourceVersion: "15200722"
+    uid: 6e6dbf24-e110-4587-a39c-5c3d48173356
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:59:49Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T21:59:49Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.696s (1.696s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:59:49Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:59:49Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb7466970360c
+    namespace: danilusilva-dev
+    resourceVersion: "15201446"
+    uid: 683343d2-7fed-4f87-a7dd-c58fbbba0804
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:02:32Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-mpzz2
+    namespace: danilusilva-dev
+    resourceVersion: "15199784"
+    uid: 942c9e77-b36a-4216-8149-309ff2cd0366
+  kind: Event
+  lastTimestamp: "2026-11-26T22:02:32Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.985s (1.985s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T22:02:32Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:02:32Z"
+    name: vitrine-58487f9c55-mpzz2.18ebb76c746dc300
+    namespace: danilusilva-dev
+    resourceVersion: "15202837"
+    uid: 94f64f51-19b7-4030-af32-332069989cf8
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- action: Binding
+  apiVersion: v1
+  eventTime: "2026-11-26T21:56:59.907341Z"
+  firstTimestamp: null
+  involvedObject:
+    apiVersion: v1
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199849"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: null
+  message: Successfully assigned danilusilva-dev/vitrine-58487f9c55-vkjxl to cluster-riopomba
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:59Z"
+    managedFields:
+    - apiVersion: events.k8s.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:action: {}
+        f:eventTime: {}
+        f:note: {}
+        f:reason: {}
+        f:regarding: {}
+        f:reportingController: {}
+        f:reportingInstance: {}
+        f:type: {}
+      manager: kube-scheduler
+      operation: Update
+      time: "2026-11-26T21:56:59Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb71eee0319ac
+    namespace: danilusilva-dev
+    resourceVersion: "15199854"
+    uid: 459f237c-573a-4446-9d29-d786b9c775d5
+  reason: Scheduled
+  reportingComponent: default-scheduler
+  reportingInstance: default-scheduler-cluster-riopomba
+  source: {}
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:01Z"
+  involvedObject:
+    apiVersion: v1
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199860"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T21:57:01Z"
+  message: Add eth0 [10.128.0.144/23] from ovn-kubernetes
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:01Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: multus-daemon
+      operation: Update
+      time: "2026-11-26T21:57:01Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb71f56d6dc5c
+    namespace: danilusilva-dev
+    resourceVersion: "15199884"
+    uid: 90faf6c2-a9a7-4a6d-bbc0-ef2768173cf8
+  reason: AddedInterface
+  reportingComponent: multus
+  reportingInstance: ""
+  source:
+    component: multus
+  type: Normal
+- apiVersion: v1
+  count: 7
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:01Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T22:02:53Z"
+  message: Pulling image "registry.access.redhat.com/ubi9/nginx-126:latest"
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:01Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:02:53Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb71f5a5894c4
+    namespace: danilusilva-dev
+    resourceVersion: "15203015"
+    uid: 53a99375-57ec-41a5-ac7c-143a1735a4b5
+  reason: Pulling
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:03Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T21:57:03Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.731s (1.731s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:03Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:57:03Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb71fc1939990
+    namespace: danilusilva-dev
+    resourceVersion: "15199917"
+    uid: 2f531c49-7710-48eb-9f5f-d4e1f799555a
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 6
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:03Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T22:00:12Z"
+  message: Container created
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:03Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:00:12Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb71fd2799f48
+    namespace: danilusilva-dev
+    resourceVersion: "15201643"
+    uid: 8a374bb0-20fc-4993-8ff9-14802088ba3d
+  reason: Created
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 6
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:03Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T22:00:12Z"
+  message: Container started
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:03Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:00:12Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb71fd36fd944
+    namespace: danilusilva-dev
+    resourceVersion: "15201644"
+    uid: 01a227b4-36a4-4150-bf2f-599b0369df1f
+  reason: Started
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:05Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T21:57:05Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.418s (1.418s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:05Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:57:05Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb720340c44e0
+    namespace: danilusilva-dev
+    resourceVersion: "15199945"
+    uid: da64f7d8-38e3-46dd-ba85-d6497b3a2fbf
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 10
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:06Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T22:02:55Z"
+  message: Back-off restarting failed container vitrine in pod vitrine-58487f9c55-vkjxl_danilusilva-dev(6ce0922f-3aee-479a-9c24-eed160534606)
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:06Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:02:55Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb7205ae4fc24
+    namespace: danilusilva-dev
+    resourceVersion: "15203031"
+    uid: 6c24dad6-a6e2-4cd4-abd6-9a29fd72f630
+  reason: BackOff
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Warning
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:22Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T21:57:22Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.569s (1.569s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:22Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:57:22Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb7242ab818ac
+    namespace: danilusilva-dev
+    resourceVersion: "15200101"
+    uid: 76d11f1c-9980-47ae-8dfa-9a886d872616
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:57:46Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T21:57:46Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.585s (1.585s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:57:46Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:57:46Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb729bf9516b4
+    namespace: danilusilva-dev
+    resourceVersion: "15200312"
+    uid: cc5b2e18-75c5-4ac1-b390-33e7d981d948
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:58:44Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T21:58:44Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.758s (1.758s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T21:58:44Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:58:44Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb7374ae8d6a8
+    namespace: danilusilva-dev
+    resourceVersion: "15200884"
+    uid: 7891ce7c-92d5-459f-b4f6-5f464e3fbcf6
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:00:11Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T22:00:11Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 2.1s (2.108s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T22:00:11Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:00:11Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb74ba1ae3280
+    namespace: danilusilva-dev
+    resourceVersion: "15201636"
+    uid: b8b7ef15-a365-4331-aa1a-785ad1e44756
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:02:55Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-58487f9c55-vkjxl
+    namespace: danilusilva-dev
+    resourceVersion: "15199851"
+    uid: 6ce0922f-3aee-479a-9c24-eed160534606
+  kind: Event
+  lastTimestamp: "2026-11-26T22:02:55Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.662s (1.662s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T22:02:55Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:02:55Z"
+    name: vitrine-58487f9c55-vkjxl.18ebb771b616284c
+    namespace: danilusilva-dev
+    resourceVersion: "15203028"
+    uid: efc8b40c-8f90-4c49-b036-8dad55729410
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:55Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-58487f9c55
+    namespace: danilusilva-dev
+    resourceVersion: "15199776"
+    uid: cf6756bc-ee89-4fc6-b29b-add2f3680867
+  kind: Event
+  lastTimestamp: "2026-11-26T21:56:55Z"
+  message: 'Created pod: vitrine-58487f9c55-mpzz2'
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:55Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T21:56:55Z"
+    name: vitrine-58487f9c55.18ebb71df93701a4
+    namespace: danilusilva-dev
+    resourceVersion: "15199783"
+    uid: b99194f1-6e2e-48cd-8a93-56173c94b320
+  reason: SuccessfulCreate
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:59Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-58487f9c55
+    namespace: danilusilva-dev
+    resourceVersion: "15199847"
+    uid: cf6756bc-ee89-4fc6-b29b-add2f3680867
+  kind: Event
+  lastTimestamp: "2026-11-26T21:56:59Z"
+  message: 'Created pod: vitrine-58487f9c55-vkjxl'
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:59Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T21:56:59Z"
+    name: vitrine-58487f9c55.18ebb71eed2ced28
+    namespace: danilusilva-dev
+    resourceVersion: "15199853"
+    uid: 831a644b-0828-4a46-80ca-91da2810fde2
+  reason: SuccessfulCreate
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:21Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-58487f9c55
+    namespace: danilusilva-dev
+    resourceVersion: "15203325"
+    uid: cf6756bc-ee89-4fc6-b29b-add2f3680867
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:21Z"
+  message: 'Deleted pod: vitrine-58487f9c55-vkjxl'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:21Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:21Z"
+    name: vitrine-58487f9c55.18ebb777dc6d8020
+    namespace: danilusilva-dev
+    resourceVersion: "15203328"
+    uid: 789845d9-c55f-4f68-8a08-e3df1b3b7488
+  reason: SuccessfulDelete
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:26Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-58487f9c55
+    namespace: danilusilva-dev
+    resourceVersion: "15203455"
+    uid: cf6756bc-ee89-4fc6-b29b-add2f3680867
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:26Z"
+  message: 'Deleted pod: vitrine-58487f9c55-mpzz2'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:26Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:26Z"
+    name: vitrine-58487f9c55.18ebb778f0b28340
+    namespace: danilusilva-dev
+    resourceVersion: "15203462"
+    uid: f46c8236-a9ae-48fe-a3a9-2983ffe98553
+  reason: SuccessfulDelete
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:36Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-595dbc7965-888cs
+    namespace: danilusilva-dev
+    resourceVersion: "14481712"
+    uid: dd58b9ec-de79-4739-baef-91a6782a9e4d
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:36Z"
+  message: Stopping container vitrine
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:36Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:36Z"
+    name: vitrine-595dbc7965-888cs.18ebb77b3f353d1c
+    namespace: danilusilva-dev
+    resourceVersion: "15203685"
+    uid: e322304c-e60f-4e01-9d25-9ae79e6c338a
+  reason: Killing
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:32Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-595dbc7965-wqmcl
+    namespace: danilusilva-dev
+    resourceVersion: "14550276"
+    uid: 0bcbc747-46b7-45f9-82f0-fae0b19f8f6c
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:32Z"
+  message: Stopping container vitrine
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:32Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:32Z"
+    name: vitrine-595dbc7965-wqmcl.18ebb77a4cf3a340
+    namespace: danilusilva-dev
+    resourceVersion: "15203623"
+    uid: a624ff20-3a20-46ae-99ea-c44baf26dabc
+  reason: Killing
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:31Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-595dbc7965
+    namespace: danilusilva-dev
+    resourceVersion: "15203593"
+    uid: a76d4da5-5aef-4670-96c9-91f7a5e2f2a8
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:31Z"
+  message: 'Deleted pod: vitrine-595dbc7965-wqmcl'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:31Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:31Z"
+    name: vitrine-595dbc7965.18ebb77a35ed81fc
+    namespace: danilusilva-dev
+    resourceVersion: "15203600"
+    uid: 0d0d690f-b3cf-4e66-a07d-5c230acb04c8
+  reason: SuccessfulDelete
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:36Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-595dbc7965
+    namespace: danilusilva-dev
+    resourceVersion: "15203672"
+    uid: a76d4da5-5aef-4670-96c9-91f7a5e2f2a8
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:36Z"
+  message: 'Deleted pod: vitrine-595dbc7965-888cs'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:36Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:36Z"
+    name: vitrine-595dbc7965.18ebb77b3315c8bc
+    namespace: danilusilva-dev
+    resourceVersion: "15203681"
+    uid: fb0e8acd-12c5-44b2-8892-b2341f52be48
+  reason: SuccessfulDelete
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- action: Binding
+  apiVersion: v1
+  eventTime: "2026-11-26T22:03:32.044127Z"
+  firstTimestamp: null
+  involvedObject:
+    apiVersion: v1
+    kind: Pod
+    name: vitrine-7cbb76cc4b-45tdv
+    namespace: danilusilva-dev
+    resourceVersion: "15203608"
+    uid: 6324104a-191d-434d-9d3c-75a412b9017b
+  kind: Event
+  lastTimestamp: null
+  message: Successfully assigned danilusilva-dev/vitrine-7cbb76cc4b-45tdv to cluster-riopomba
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:32Z"
+    managedFields:
+    - apiVersion: events.k8s.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:action: {}
+        f:eventTime: {}
+        f:note: {}
+        f:reason: {}
+        f:regarding: {}
+        f:reportingController: {}
+        f:reportingInstance: {}
+        f:type: {}
+      manager: kube-scheduler
+      operation: Update
+      time: "2026-11-26T22:03:32Z"
+    name: vitrine-7cbb76cc4b-45tdv.18ebb77a3b2f94e8
+    namespace: danilusilva-dev
+    resourceVersion: "15203612"
+    uid: 10013453-443a-4c12-8d09-6ebef56e47dd
+  reason: Scheduled
+  reportingComponent: default-scheduler
+  reportingInstance: default-scheduler-cluster-riopomba
+  source: {}
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:33Z"
+  involvedObject:
+    apiVersion: v1
+    kind: Pod
+    name: vitrine-7cbb76cc4b-45tdv
+    namespace: danilusilva-dev
+    resourceVersion: "15203625"
+    uid: 6324104a-191d-434d-9d3c-75a412b9017b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:33Z"
+  message: Add eth0 [10.128.0.157/23] from ovn-kubernetes
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:33Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: multus-daemon
+      operation: Update
+      time: "2026-11-26T22:03:33Z"
+    name: vitrine-7cbb76cc4b-45tdv.18ebb77a9cfab0cc
+    namespace: danilusilva-dev
+    resourceVersion: "15203643"
+    uid: a1ecd7b8-de6a-47bf-8c8b-fb08883d9044
+  reason: AddedInterface
+  reportingComponent: multus
+  reportingInstance: ""
+  source:
+    component: multus
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:33Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-45tdv
+    namespace: danilusilva-dev
+    resourceVersion: "15203610"
+    uid: 6324104a-191d-434d-9d3c-75a412b9017b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:33Z"
+  message: Pulling image "registry.access.redhat.com/ubi9/nginx-126:latest"
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:33Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:33Z"
+    name: vitrine-7cbb76cc4b-45tdv.18ebb77a9f9f1f98
+    namespace: danilusilva-dev
+    resourceVersion: "15203646"
+    uid: f24ca8e6-fe81-48a2-a503-254405278bf8
+  reason: Pulling
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:35Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-45tdv
+    namespace: danilusilva-dev
+    resourceVersion: "15203610"
+    uid: 6324104a-191d-434d-9d3c-75a412b9017b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:35Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.557s (1.557s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:35Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:35Z"
+    name: vitrine-7cbb76cc4b-45tdv.18ebb77afc734fa0
+    namespace: danilusilva-dev
+    resourceVersion: "15203662"
+    uid: 54755e11-ddfd-4ffb-a78e-04d5fbc9443c
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:35Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-45tdv
+    namespace: danilusilva-dev
+    resourceVersion: "15203610"
+    uid: 6324104a-191d-434d-9d3c-75a412b9017b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:35Z"
+  message: Container created
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:35Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:35Z"
+    name: vitrine-7cbb76cc4b-45tdv.18ebb77b0f5b7368
+    namespace: danilusilva-dev
+    resourceVersion: "15203664"
+    uid: c04313ee-6f50-4d78-8744-67d071fdeefd
+  reason: Created
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:35Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-45tdv
+    namespace: danilusilva-dev
+    resourceVersion: "15203610"
+    uid: 6324104a-191d-434d-9d3c-75a412b9017b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:35Z"
+  message: Container started
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:35Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:35Z"
+    name: vitrine-7cbb76cc4b-45tdv.18ebb77b109facf8
+    namespace: danilusilva-dev
+    resourceVersion: "15203665"
+    uid: fdad11f6-6807-4e73-bba0-276affb7a996
+  reason: Started
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- action: Binding
+  apiVersion: v1
+  eventTime: "2026-11-26T22:03:26.615749Z"
+  firstTimestamp: null
+  involvedObject:
+    apiVersion: v1
+    kind: Pod
+    name: vitrine-7cbb76cc4b-gplgs
+    namespace: danilusilva-dev
+    resourceVersion: "15203467"
+    uid: cac87654-de4c-4666-8ee8-23692b4b5466
+  kind: Event
+  lastTimestamp: null
+  message: Successfully assigned danilusilva-dev/vitrine-7cbb76cc4b-gplgs to cluster-riopomba
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:26Z"
+    managedFields:
+    - apiVersion: events.k8s.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:action: {}
+        f:eventTime: {}
+        f:note: {}
+        f:reason: {}
+        f:regarding: {}
+        f:reportingController: {}
+        f:reportingInstance: {}
+        f:type: {}
+      manager: kube-scheduler
+      operation: Update
+      time: "2026-11-26T22:03:26Z"
+    name: vitrine-7cbb76cc4b-gplgs.18ebb778f7a10d48
+    namespace: danilusilva-dev
+    resourceVersion: "15203474"
+    uid: 134d7090-a8eb-43ef-ae68-f9cd2bf38dd4
+  reason: Scheduled
+  reportingComponent: default-scheduler
+  reportingInstance: default-scheduler-cluster-riopomba
+  source: {}
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:28Z"
+  involvedObject:
+    apiVersion: v1
+    kind: Pod
+    name: vitrine-7cbb76cc4b-gplgs
+    namespace: danilusilva-dev
+    resourceVersion: "15203482"
+    uid: cac87654-de4c-4666-8ee8-23692b4b5466
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:28Z"
+  message: Add eth0 [10.128.0.156/23] from ovn-kubernetes
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:28Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: multus-daemon
+      operation: Update
+      time: "2026-11-26T22:03:28Z"
+    name: vitrine-7cbb76cc4b-gplgs.18ebb779659d8ee8
+    namespace: danilusilva-dev
+    resourceVersion: "15203505"
+    uid: 712dc3c2-727a-4978-9ec4-4dfbbba07ffc
+  reason: AddedInterface
+  reportingComponent: multus
+  reportingInstance: ""
+  source:
+    component: multus
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:28Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-gplgs
+    namespace: danilusilva-dev
+    resourceVersion: "15203471"
+    uid: cac87654-de4c-4666-8ee8-23692b4b5466
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:28Z"
+  message: Pulling image "registry.access.redhat.com/ubi9/nginx-126:latest"
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:28Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:28Z"
+    name: vitrine-7cbb76cc4b-gplgs.18ebb779699e6b5c
+    namespace: danilusilva-dev
+    resourceVersion: "15203509"
+    uid: 6873b9d6-1d60-40ee-ad27-56e1ebfeac1c
+  reason: Pulling
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:30Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-gplgs
+    namespace: danilusilva-dev
+    resourceVersion: "15203471"
+    uid: cac87654-de4c-4666-8ee8-23692b4b5466
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:30Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.563s (1.563s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:30Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:30Z"
+    name: vitrine-7cbb76cc4b-gplgs.18ebb779c6d1f014
+    namespace: danilusilva-dev
+    resourceVersion: "15203552"
+    uid: e92a7a80-fb0c-4945-97e3-1fa3adbf8cb2
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:30Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-gplgs
+    namespace: danilusilva-dev
+    resourceVersion: "15203471"
+    uid: cac87654-de4c-4666-8ee8-23692b4b5466
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:30Z"
+  message: Container created
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:30Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:30Z"
+    name: vitrine-7cbb76cc4b-gplgs.18ebb779f045114c
+    namespace: danilusilva-dev
+    resourceVersion: "15203562"
+    uid: a1a05e83-add5-4b95-852c-2ecd353e431a
+  reason: Created
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:30Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-gplgs
+    namespace: danilusilva-dev
+    resourceVersion: "15203471"
+    uid: cac87654-de4c-4666-8ee8-23692b4b5466
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:30Z"
+  message: Container started
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:30Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:30Z"
+    name: vitrine-7cbb76cc4b-gplgs.18ebb779f780839c
+    namespace: danilusilva-dev
+    resourceVersion: "15203566"
+    uid: d81c7f22-0ac0-43d7-9bb6-f9283a8d8cec
+  reason: Started
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- action: Binding
+  apiVersion: v1
+  eventTime: "2026-11-26T22:03:21.938955Z"
+  firstTimestamp: null
+  involvedObject:
+    apiVersion: v1
+    kind: Pod
+    name: vitrine-7cbb76cc4b-j8ss4
+    namespace: danilusilva-dev
+    resourceVersion: "15203337"
+    uid: 2260ea46-50da-49df-9961-08bacc95b465
+  kind: Event
+  lastTimestamp: null
+  message: Successfully assigned danilusilva-dev/vitrine-7cbb76cc4b-j8ss4 to cluster-riopomba
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:21Z"
+    managedFields:
+    - apiVersion: events.k8s.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:action: {}
+        f:eventTime: {}
+        f:note: {}
+        f:reason: {}
+        f:regarding: {}
+        f:reportingController: {}
+        f:reportingInstance: {}
+        f:type: {}
+      manager: kube-scheduler
+      operation: Update
+      time: "2026-11-26T22:03:21Z"
+    name: vitrine-7cbb76cc4b-j8ss4.18ebb777e0decee8
+    namespace: danilusilva-dev
+    resourceVersion: "15203341"
+    uid: 47d8f5c2-88a1-4b33-86b3-6d19b2f24398
+  reason: Scheduled
+  reportingComponent: default-scheduler
+  reportingInstance: default-scheduler-cluster-riopomba
+  source: {}
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:23Z"
+  involvedObject:
+    apiVersion: v1
+    kind: Pod
+    name: vitrine-7cbb76cc4b-j8ss4
+    namespace: danilusilva-dev
+    resourceVersion: "15203347"
+    uid: 2260ea46-50da-49df-9961-08bacc95b465
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:23Z"
+  message: Add eth0 [10.128.0.153/23] from ovn-kubernetes
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:23Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: multus-daemon
+      operation: Update
+      time: "2026-11-26T22:03:23Z"
+    name: vitrine-7cbb76cc4b-j8ss4.18ebb77822c66190
+    namespace: danilusilva-dev
+    resourceVersion: "15203363"
+    uid: fa3e810f-6371-4609-9fe2-fd00c96b7370
+  reason: AddedInterface
+  reportingComponent: multus
+  reportingInstance: ""
+  source:
+    component: multus
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:23Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-j8ss4
+    namespace: danilusilva-dev
+    resourceVersion: "15203338"
+    uid: 2260ea46-50da-49df-9961-08bacc95b465
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:23Z"
+  message: Pulling image "registry.access.redhat.com/ubi9/nginx-126:latest"
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:23Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:23Z"
+    name: vitrine-7cbb76cc4b-j8ss4.18ebb77826af021c
+    namespace: danilusilva-dev
+    resourceVersion: "15203365"
+    uid: a329139b-5372-441f-a8c0-a0aa79ffc88b
+  reason: Pulling
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:24Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-j8ss4
+    namespace: danilusilva-dev
+    resourceVersion: "15203338"
+    uid: 2260ea46-50da-49df-9961-08bacc95b465
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:24Z"
+  message: 'Successfully pulled image "registry.access.redhat.com/ubi9/nginx-126:latest"
+    in 1.644s (1.644s including waiting). Image size: 339106241 bytes.'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:24Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:24Z"
+    name: vitrine-7cbb76cc4b-j8ss4.18ebb77888b1dd7c
+    namespace: danilusilva-dev
+    resourceVersion: "15203428"
+    uid: c8b7e243-032f-4035-a261-cec3b7a35b3d
+  reason: Pulled
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:25Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-j8ss4
+    namespace: danilusilva-dev
+    resourceVersion: "15203338"
+    uid: 2260ea46-50da-49df-9961-08bacc95b465
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:25Z"
+  message: Container created
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:25Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:25Z"
+    name: vitrine-7cbb76cc4b-j8ss4.18ebb778a61fe7f0
+    namespace: danilusilva-dev
+    resourceVersion: "15203438"
+    uid: ace781ad-0cea-4299-b9c9-b1d6e8930f57
+  reason: Created
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:25Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine}
+    kind: Pod
+    name: vitrine-7cbb76cc4b-j8ss4
+    namespace: danilusilva-dev
+    resourceVersion: "15203338"
+    uid: 2260ea46-50da-49df-9961-08bacc95b465
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:25Z"
+  message: Container started
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:25Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T22:03:25Z"
+    name: vitrine-7cbb76cc4b-j8ss4.18ebb778a9f5b4f4
+    namespace: danilusilva-dev
+    resourceVersion: "15203441"
+    uid: 90babd50-a982-49e7-94ed-70c2a4b2f047
+  reason: Started
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:21Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-7cbb76cc4b
+    namespace: danilusilva-dev
+    resourceVersion: "15203332"
+    uid: 8dfc0129-89d3-4f2b-b65e-eedcbeea0f93
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:21Z"
+  message: 'Created pod: vitrine-7cbb76cc4b-j8ss4'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:21Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:21Z"
+    name: vitrine-7cbb76cc4b.18ebb777e05e149c
+    namespace: danilusilva-dev
+    resourceVersion: "15203339"
+    uid: 12f6eaa2-6fe7-4ba4-81ec-b235edb10b63
+  reason: SuccessfulCreate
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:26Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-7cbb76cc4b
+    namespace: danilusilva-dev
+    resourceVersion: "15203464"
+    uid: 8dfc0129-89d3-4f2b-b65e-eedcbeea0f93
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:26Z"
+  message: 'Created pod: vitrine-7cbb76cc4b-gplgs'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:26Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:26Z"
+    name: vitrine-7cbb76cc4b.18ebb778f62cd0b4
+    namespace: danilusilva-dev
+    resourceVersion: "15203469"
+    uid: 6334ae76-97fb-41ff-b74d-106f9cb50030
+  reason: SuccessfulCreate
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:32Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: ReplicaSet
+    name: vitrine-7cbb76cc4b
+    namespace: danilusilva-dev
+    resourceVersion: "15203604"
+    uid: 8dfc0129-89d3-4f2b-b65e-eedcbeea0f93
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:32Z"
+  message: 'Created pod: vitrine-7cbb76cc4b-45tdv'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:32Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:32Z"
+    name: vitrine-7cbb76cc4b.18ebb77a3a28ac38
+    namespace: danilusilva-dev
+    resourceVersion: "15203611"
+    uid: da95f38d-4b50-46c7-a062-e21c16cd358d
+  reason: SuccessfulCreate
+  reportingComponent: replicaset-controller
+  reportingInstance: ""
+  source:
+    component: replicaset-controller
+  type: Normal
+- apiVersion: v1
+  count: 510
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:13Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-8drxc
+    namespace: danilusilva-dev
+    resourceVersion: "13808214"
+    uid: 7e793e72-b71b-44de-a3c9-043510fcadbe
+  kind: Event
+  lastTimestamp: "2026-11-26T19:16:21Z"
+  message: Pulling image "registry.access.redhat.com/ubi9/nginx-126:versao-antiga"
+  metadata:
+    creationTimestamp: "2026-11-26T19:16:21Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T19:16:21Z"
+    name: vitrine-antiga-8465756594-8drxc.18eb20bd48ed2d60
+    namespace: danilusilva-dev
+    resourceVersion: "15118777"
+    uid: 3aa5d9ec-6408-46dd-9b17-1753878a0975
+  reason: Pulling
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 510
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:15Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-8drxc
+    namespace: danilusilva-dev
+    resourceVersion: "13808214"
+    uid: 7e793e72-b71b-44de-a3c9-043510fcadbe
+  kind: Event
+  lastTimestamp: "2026-11-26T19:16:23Z"
+  message: 'Failed to pull image "registry.access.redhat.com/ubi9/nginx-126:versao-antiga":
+    unable to pull image or OCI artifact: pull image err: initializing source docker://registry.access.redhat.com/ubi9/nginx-126:versao-antiga:
+    reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest
+    unknown; artifact err: image reference: get manifest from ref: create image source:
+    reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest
+    unknown'
+  metadata:
+    creationTimestamp: "2026-11-26T16:11:16Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T19:16:23Z"
+    name: vitrine-antiga-8465756594-8drxc.18eb20bdc2f79f64
+    namespace: danilusilva-dev
+    resourceVersion: "15118789"
+    uid: 419fd5ef-7e86-4bda-99b7-80b34eafcf8d
+  reason: Failed
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Warning
+- apiVersion: v1
+  count: 12089
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:16Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-8drxc
+    namespace: danilusilva-dev
+    resourceVersion: "13808214"
+    uid: 7e793e72-b71b-44de-a3c9-043510fcadbe
+  kind: Event
+  lastTimestamp: "2026-11-26T21:51:25Z"
+  message: Back-off pulling image "registry.access.redhat.com/ubi9/nginx-126:versao-antiga"
+  metadata:
+    creationTimestamp: "2026-11-25T00:01:16Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:51:25Z"
+    name: vitrine-antiga-8465756594-8drxc.18eb20bdf07ad6b8
+    namespace: danilusilva-dev
+    resourceVersion: "15197056"
+    uid: c1b23efa-e95f-42f1-b358-868d298e50aa
+  reason: BackOff
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 12089
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:16Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-8drxc
+    namespace: danilusilva-dev
+    resourceVersion: "13808214"
+    uid: 7e793e72-b71b-44de-a3c9-043510fcadbe
+  kind: Event
+  lastTimestamp: "2026-11-26T21:51:25Z"
+  message: 'Error: ImagePullBackOff'
+  metadata:
+    creationTimestamp: "2026-11-25T00:01:16Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:51:25Z"
+    name: vitrine-antiga-8465756594-8drxc.18eb20bdf07b70a0
+    namespace: danilusilva-dev
+    resourceVersion: "15197057"
+    uid: 215ebb07-eba4-4ec5-9692-0f83e0935846
+  reason: Failed
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Warning
+- apiVersion: v1
+  count: 535
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:16Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-rkct4
+    namespace: danilusilva-dev
+    resourceVersion: "13808222"
+    uid: 1e8a481f-f9cb-46ef-a0c5-7911aa6e35ea
+  kind: Event
+  lastTimestamp: "2026-11-26T21:21:23Z"
+  message: Pulling image "registry.access.redhat.com/ubi9/nginx-126:versao-antiga"
+  metadata:
+    creationTimestamp: "2026-11-26T21:16:19Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:21:23Z"
+    name: vitrine-antiga-8465756594-rkct4.18eb20bdd8ce68cc
+    namespace: danilusilva-dev
+    resourceVersion: "15181969"
+    uid: b51f8c5f-f990-45b5-8f02-47e167e59d41
+  reason: Pulling
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 535
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:17Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-rkct4
+    namespace: danilusilva-dev
+    resourceVersion: "13808222"
+    uid: 1e8a481f-f9cb-46ef-a0c5-7911aa6e35ea
+  kind: Event
+  lastTimestamp: "2026-11-26T21:21:25Z"
+  message: 'Failed to pull image "registry.access.redhat.com/ubi9/nginx-126:versao-antiga":
+    unable to pull image or OCI artifact: pull image err: initializing source docker://registry.access.redhat.com/ubi9/nginx-126:versao-antiga:
+    reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest
+    unknown; artifact err: image reference: get manifest from ref: create image source:
+    reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest
+    unknown'
+  metadata:
+    creationTimestamp: "2026-11-26T21:16:21Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:21:25Z"
+    name: vitrine-antiga-8465756594-rkct4.18eb20be3ad64b48
+    namespace: danilusilva-dev
+    resourceVersion: "15181984"
+    uid: dc957f21-a320-49e6-b4a2-0c63dbb44467
+  reason: Failed
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Warning
+- apiVersion: v1
+  count: 12081
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:18Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-rkct4
+    namespace: danilusilva-dev
+    resourceVersion: "13808222"
+    uid: 1e8a481f-f9cb-46ef-a0c5-7911aa6e35ea
+  kind: Event
+  lastTimestamp: "2026-11-26T21:51:25Z"
+  message: Back-off pulling image "registry.access.redhat.com/ubi9/nginx-126:versao-antiga"
+  metadata:
+    creationTimestamp: "2026-11-25T00:01:18Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:51:25Z"
+    name: vitrine-antiga-8465756594-rkct4.18eb20be74f53794
+    namespace: danilusilva-dev
+    resourceVersion: "15197058"
+    uid: bce18d81-6d98-4d12-a1c0-af7c9a068c5a
+  reason: BackOff
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 12081
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:18Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-rkct4
+    namespace: danilusilva-dev
+    resourceVersion: "13808222"
+    uid: 1e8a481f-f9cb-46ef-a0c5-7911aa6e35ea
+  kind: Event
+  lastTimestamp: "2026-11-26T21:51:25Z"
+  message: 'Error: ImagePullBackOff'
+  metadata:
+    creationTimestamp: "2026-11-25T00:01:18Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:51:25Z"
+    name: vitrine-antiga-8465756594-rkct4.18eb20be74f7a128
+    namespace: danilusilva-dev
+    resourceVersion: "15197059"
+    uid: b8198871-037a-49bf-bde0-eff99e139364
+  reason: Failed
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Warning
+- apiVersion: v1
+  count: 510
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:14Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-x48z5
+    namespace: danilusilva-dev
+    resourceVersion: "13808221"
+    uid: 02db3ac9-a259-4b2b-ae93-79711af28f03
+  kind: Event
+  lastTimestamp: "2026-11-26T19:16:27Z"
+  message: Pulling image "registry.access.redhat.com/ubi9/nginx-126:versao-antiga"
+  metadata:
+    creationTimestamp: "2026-11-26T10:11:26Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T19:16:27Z"
+    name: vitrine-antiga-8465756594-x48z5.18eb20bd8c2a60ac
+    namespace: danilusilva-dev
+    resourceVersion: "15118823"
+    uid: ad5296f7-8792-4239-99b9-5ab99c9fd1e8
+  reason: Pulling
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 508
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:16Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-x48z5
+    namespace: danilusilva-dev
+    resourceVersion: "13808221"
+    uid: 02db3ac9-a259-4b2b-ae93-79711af28f03
+  kind: Event
+  lastTimestamp: "2026-11-26T19:16:29Z"
+  message: 'Failed to pull image "registry.access.redhat.com/ubi9/nginx-126:versao-antiga":
+    unable to pull image or OCI artifact: pull image err: initializing source docker://registry.access.redhat.com/ubi9/nginx-126:versao-antiga:
+    reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest
+    unknown; artifact err: image reference: get manifest from ref: create image source:
+    reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest
+    unknown'
+  metadata:
+    creationTimestamp: "2026-11-26T10:11:28Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T19:16:29Z"
+    name: vitrine-antiga-8465756594-x48z5.18eb20bdee068260
+    namespace: danilusilva-dev
+    resourceVersion: "15118838"
+    uid: a13c9f89-f2cf-4a0c-a3f7-4690af00e7a5
+  reason: Failed
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Warning
+- apiVersion: v1
+  count: 12071
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:17Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-x48z5
+    namespace: danilusilva-dev
+    resourceVersion: "13808221"
+    uid: 02db3ac9-a259-4b2b-ae93-79711af28f03
+  kind: Event
+  lastTimestamp: "2026-11-26T21:51:27Z"
+  message: Back-off pulling image "registry.access.redhat.com/ubi9/nginx-126:versao-antiga"
+  metadata:
+    creationTimestamp: "2026-11-25T00:01:17Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:51:27Z"
+    name: vitrine-antiga-8465756594-x48z5.18eb20be358dfab4
+    namespace: danilusilva-dev
+    resourceVersion: "15197078"
+    uid: f9e5b7f8-5182-45d8-acf4-dcda2d415ec2
+  reason: BackOff
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Normal
+- apiVersion: v1
+  count: 12071
+  eventTime: null
+  firstTimestamp: "2026-11-25T00:01:17Z"
+  involvedObject:
+    apiVersion: v1
+    fieldPath: spec.containers{vitrine-antiga}
+    kind: Pod
+    name: vitrine-antiga-8465756594-x48z5
+    namespace: danilusilva-dev
+    resourceVersion: "13808221"
+    uid: 02db3ac9-a259-4b2b-ae93-79711af28f03
+  kind: Event
+  lastTimestamp: "2026-11-26T21:51:27Z"
+  message: 'Error: ImagePullBackOff'
+  metadata:
+    creationTimestamp: "2026-11-25T00:01:17Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:reportingInstance: {}
+        f:source:
+          f:component: {}
+          f:host: {}
+        f:type: {}
+      manager: kubelet
+      operation: Update
+      time: "2026-11-26T21:51:27Z"
+    name: vitrine-antiga-8465756594-x48z5.18eb20be358e9438
+    namespace: danilusilva-dev
+    resourceVersion: "15197079"
+    uid: 1e92680b-6c65-4370-a8ed-f2da79e92ca3
+  reason: Failed
+  reportingComponent: kubelet
+  reportingInstance: cluster-riopomba
+  source:
+    component: kubelet
+    host: cluster-riopomba
+  type: Warning
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:55Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15199765"
+    uid: 3c649981-5035-4cda-98dc-17a3cd20442b
+  kind: Event
+  lastTimestamp: "2026-11-26T21:56:55Z"
+  message: Scaled down replica set vitrine-54ff7566c6 from 2 to 1
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:55Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T21:56:55Z"
+    name: vitrine.18ebb71df5778f48
+    namespace: danilusilva-dev
+    resourceVersion: "15199771"
+    uid: 5d65a4a8-0845-4b3c-96ef-4b86f4a587e5
+  reason: ScalingReplicaSet
+  reportingComponent: deployment-controller
+  reportingInstance: ""
+  source:
+    component: deployment-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:55Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15199768"
+    uid: 3c649981-5035-4cda-98dc-17a3cd20442b
+  kind: Event
+  lastTimestamp: "2026-11-26T21:56:55Z"
+  message: Scaled up replica set vitrine-58487f9c55 from 0 to 1
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:55Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T21:56:55Z"
+    name: vitrine.18ebb71df7678b8c
+    namespace: danilusilva-dev
+    resourceVersion: "15199778"
+    uid: a87ac11f-1dc4-4aa2-af2c-851851316d4e
+  reason: ScalingReplicaSet
+  reportingComponent: deployment-controller
+  reportingInstance: ""
+  source:
+    component: deployment-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:59Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15199800"
+    uid: 3c649981-5035-4cda-98dc-17a3cd20442b
+  kind: Event
+  lastTimestamp: "2026-11-26T21:56:59Z"
+  message: Scaled down replica set vitrine-54ff7566c6 from 1 to 0
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:59Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T21:56:59Z"
+    name: vitrine.18ebb71ee790acb0
+    namespace: danilusilva-dev
+    resourceVersion: "15199839"
+    uid: 5ae7bbe5-4d5c-4fb4-ad74-2523777578a2
+  reason: ScalingReplicaSet
+  reportingComponent: deployment-controller
+  reportingInstance: ""
+  source:
+    component: deployment-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T21:56:59Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15199800"
+    uid: 3c649981-5035-4cda-98dc-17a3cd20442b
+  kind: Event
+  lastTimestamp: "2026-11-26T21:56:59Z"
+  message: Scaled up replica set vitrine-58487f9c55 from 1 to 2
+  metadata:
+    creationTimestamp: "2026-11-26T21:56:59Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T21:56:59Z"
+    name: vitrine.18ebb71eeba647b0
+    namespace: danilusilva-dev
+    resourceVersion: "15199848"
+    uid: 2558195e-d15c-471d-9714-c2a050f95c42
+  reason: ScalingReplicaSet
+  reportingComponent: deployment-controller
+  reportingInstance: ""
+  source:
+    component: deployment-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:21Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15203315"
+    uid: 3c649981-5035-4cda-98dc-17a3cd20442b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:21Z"
+  message: Scaled down replica set vitrine-58487f9c55 from 2 to 1
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:21Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:21Z"
+    name: vitrine.18ebb777dbb7c000
+    namespace: danilusilva-dev
+    resourceVersion: "15203326"
+    uid: 49c8a070-05dc-465c-97c5-e2481c8f4ef9
+  reason: ScalingReplicaSet
+  reportingComponent: deployment-controller
+  reportingInstance: ""
+  source:
+    component: deployment-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:21Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15203320"
+    uid: 3c649981-5035-4cda-98dc-17a3cd20442b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:21Z"
+  message: Scaled up replica set vitrine-7cbb76cc4b from 0 to 1
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:21Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:21Z"
+    name: vitrine.18ebb777ddf091f8
+    namespace: danilusilva-dev
+    resourceVersion: "15203334"
+    uid: e17e6972-f522-4765-bcb0-f95b8e1d387d
+  reason: ScalingReplicaSet
+  reportingComponent: deployment-controller
+  reportingInstance: ""
+  source:
+    component: deployment-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:26Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15203358"
+    uid: 3c649981-5035-4cda-98dc-17a3cd20442b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:26Z"
+  message: Scaled down replica set vitrine-58487f9c55 from 1 to 0
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:26Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:26Z"
+    name: vitrine.18ebb778eebb038c
+    namespace: danilusilva-dev
+    resourceVersion: "15203456"
+    uid: 27ce240b-de2a-4db2-8dbf-5a04809471b3
+  reason: ScalingReplicaSet
+  reportingComponent: deployment-controller
+  reportingInstance: ""
+  source:
+    component: deployment-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:26Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15203358"
+    uid: 3c649981-5035-4cda-98dc-17a3cd20442b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:26Z"
+  message: Scaled up replica set vitrine-7cbb76cc4b from 1 to 2
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:26Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:26Z"
+    name: vitrine.18ebb778f31837d8
+    namespace: danilusilva-dev
+    resourceVersion: "15203466"
+    uid: 3cb67998-d7c5-41fe-8fe1-12d0f931fc46
+  reason: ScalingReplicaSet
+  reportingComponent: deployment-controller
+  reportingInstance: ""
+  source:
+    component: deployment-controller
+  type: Normal
+- apiVersion: v1
+  count: 1
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:31Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15203503"
+    uid: 3c649981-5035-4cda-98dc-17a3cd20442b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:31Z"
+  message: Scaled down replica set vitrine-595dbc7965 from 2 to 1
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:31Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:reportingComponent: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:31Z"
+    name: vitrine.18ebb77a34c787c8
+    namespace: danilusilva-dev
+    resourceVersion: "15203597"
+    uid: 2606ae62-0d23-4455-a0a9-b966632e55aa
+  reason: ScalingReplicaSet
+  reportingComponent: deployment-controller
+  reportingInstance: ""
+  source:
+    component: deployment-controller
+  type: Normal
+- apiVersion: v1
+  count: 2
+  eventTime: null
+  firstTimestamp: "2026-11-26T22:03:32Z"
+  involvedObject:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "15203598"
+    uid: 3c649981-5035-4cda-98dc-17a3cd20442b
+  kind: Event
+  lastTimestamp: "2026-11-26T22:03:36Z"
+  message: '(combined from similar events): Scaled down replica set vitrine-595dbc7965
+    from 1 to 0'
+  metadata:
+    creationTimestamp: "2026-11-26T22:03:32Z"
+    managedFields:
+    - apiVersion: v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:count: {}
+        f:firstTimestamp: {}
+        f:involvedObject: {}
+        f:lastTimestamp: {}
+        f:message: {}
+        f:reason: {}
+        f:source:
+          f:component: {}
+        f:type: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:36Z"
+    name: vitrine.18ebb77a38d9173c
+    namespace: danilusilva-dev
+    resourceVersion: "15203675"
+    uid: a022bd40-69da-4bf6-81c3-d63ad26a27f2
+  reason: ScalingReplicaSet
+  reportingComponent: ""
+  reportingInstance: ""
+  source:
+    component: deployment-controller
+  type: Normal
+kind: EventList
+metadata:
+  resourceVersion: "15206585"

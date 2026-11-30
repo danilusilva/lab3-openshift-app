@@ -1,0 +1,123 @@
+---
+apiVersion: route.openshift.io/v1
+items:
+- apiVersion: route.openshift.io/v1
+  kind: Route
+  metadata:
+    annotations:
+      openshift.io/host.generated: "true"
+    creationTimestamp: "2026-11-25T23:40:02Z"
+    generation: 1
+    managedFields:
+    - apiVersion: route.openshift.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:spec:
+          f:port:
+            .: {}
+            f:targetPort: {}
+          f:to:
+            f:kind: {}
+            f:name: {}
+            f:weight: {}
+          f:wildcardPolicy: {}
+      manager: Mozilla
+      operation: Update
+      time: "2026-11-25T23:40:02Z"
+    - apiVersion: route.openshift.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:status:
+          f:ingress: {}
+      manager: openshift-router
+      operation: Update
+      subresource: status
+      time: "2026-11-25T23:40:02Z"
+    name: vitrine
+    namespace: danilusilva-dev
+    resourceVersion: "14542238"
+    uid: 97d1439a-af8c-4004-a286-d0783d2e432e
+  spec:
+    host: vitrine-danilusilva-dev.apps.riopomba.aopatricio.com
+    port:
+      targetPort: 8080
+    to:
+      kind: Service
+      name: vitrine
+      weight: 100
+    wildcardPolicy: None
+  status:
+    ingress:
+    - conditions:
+      - lastTransitionTime: "2026-11-25T23:40:02Z"
+        status: "True"
+        type: Admitted
+      host: vitrine-danilusilva-dev.apps.riopomba.aopatricio.com
+      routerCanonicalHostname: router-default.apps.riopomba.aopatricio.com
+      routerName: default
+      wildcardPolicy: None
+- apiVersion: route.openshift.io/v1
+  kind: Route
+  metadata:
+    annotations:
+      openshift.io/host.generated: "true"
+    creationTimestamp: "2026-11-25T23:44:41Z"
+    generation: 1
+    managedFields:
+    - apiVersion: route.openshift.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:spec:
+          f:port:
+            .: {}
+            f:targetPort: {}
+          f:tls:
+            .: {}
+            f:insecureEdgeTerminationPolicy: {}
+            f:termination: {}
+          f:to:
+            f:kind: {}
+            f:name: {}
+            f:weight: {}
+          f:wildcardPolicy: {}
+      manager: Mozilla
+      operation: Update
+      time: "2026-11-25T23:44:41Z"
+    - apiVersion: route.openshift.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:status:
+          f:ingress: {}
+      manager: openshift-router
+      operation: Update
+      subresource: status
+      time: "2026-11-25T23:44:41Z"
+    name: vitrine-tls
+    namespace: danilusilva-dev
+    resourceVersion: "14545130"
+    uid: c7409e64-4d71-40c4-8188-374977c004cd
+  spec:
+    host: vitrine-tls-danilusilva-dev.apps.riopomba.aopatricio.com
+    port:
+      targetPort: 8080
+    tls:
+      insecureEdgeTerminationPolicy: Redirect
+      termination: edge
+    to:
+      kind: Service
+      name: vitrine
+      weight: 100
+    wildcardPolicy: None
+  status:
+    ingress:
+    - conditions:
+      - lastTransitionTime: "2026-11-25T23:44:41Z"
+        status: "True"
+        type: Admitted
+      host: vitrine-tls-danilusilva-dev.apps.riopomba.aopatricio.com
+      routerCanonicalHostname: router-default.apps.riopomba.aopatricio.com
+      routerName: default
+      wildcardPolicy: None
+kind: RouteList
+metadata:
+  resourceVersion: "15206585"

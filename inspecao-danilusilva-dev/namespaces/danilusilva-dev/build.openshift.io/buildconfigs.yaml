@@ -1,0 +1,67 @@
+---
+apiVersion: build.openshift.io/v1
+items:
+- apiVersion: build.openshift.io/v1
+  kind: BuildConfig
+  metadata:
+    creationTimestamp: "2026-11-25T23:13:52Z"
+    generation: 4
+    managedFields:
+    - apiVersion: build.openshift.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:spec:
+          f:output:
+            f:to: {}
+          f:runPolicy: {}
+          f:source:
+            f:contextDir: {}
+            f:git:
+              .: {}
+              f:uri: {}
+            f:type: {}
+          f:strategy:
+            f:dockerStrategy:
+              .: {}
+              f:dockerfilePath: {}
+            f:type: {}
+      manager: Mozilla
+      operation: Update
+      time: "2026-11-25T23:13:52Z"
+    - apiVersion: build.openshift.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:status:
+          f:lastVersion: {}
+      manager: openshift-apiserver
+      operation: Update
+      time: "2026-11-25T23:29:54Z"
+    name: agenda
+    namespace: danilusilva-dev
+    resourceVersion: "14536435"
+    uid: f7fa889a-3d9e-49db-9bf1-3fb1fae20549
+  spec:
+    failedBuildsHistoryLimit: 5
+    nodeSelector: null
+    output:
+      to:
+        kind: ImageStreamTag
+        name: agenda:v1
+    postCommit: {}
+    resources: {}
+    runPolicy: Serial
+    source:
+      contextDir: /
+      git:
+        uri: https://github.com/danilusilva/lab3-openshift-app.git
+      type: Git
+    strategy:
+      dockerStrategy:
+        dockerfilePath: Dockerfile
+      type: Docker
+    successfulBuildsHistoryLimit: 5
+  status:
+    lastVersion: 3
+kind: BuildConfigList
+metadata:
+  resourceVersion: "15206584"

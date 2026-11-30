@@ -1,0 +1,92 @@
+---
+apiVersion: discovery.k8s.io/v1
+items:
+- addressType: IPv4
+  apiVersion: discovery.k8s.io/v1
+  endpoints:
+  - addresses:
+    - 10.128.0.153
+    conditions:
+      ready: true
+      serving: true
+      terminating: false
+    nodeName: cluster-riopomba
+    targetRef:
+      kind: Pod
+      name: vitrine-7cbb76cc4b-j8ss4
+      namespace: danilusilva-dev
+      uid: 2260ea46-50da-49df-9961-08bacc95b465
+  - addresses:
+    - 10.128.0.156
+    conditions:
+      ready: true
+      serving: true
+      terminating: false
+    nodeName: cluster-riopomba
+    targetRef:
+      kind: Pod
+      name: vitrine-7cbb76cc4b-gplgs
+      namespace: danilusilva-dev
+      uid: cac87654-de4c-4666-8ee8-23692b4b5466
+  - addresses:
+    - 10.128.0.157
+    conditions:
+      ready: true
+      serving: true
+      terminating: false
+    nodeName: cluster-riopomba
+    targetRef:
+      kind: Pod
+      name: vitrine-7cbb76cc4b-45tdv
+      namespace: danilusilva-dev
+      uid: 6324104a-191d-434d-9d3c-75a412b9017b
+  kind: EndpointSlice
+  metadata:
+    annotations:
+      endpoints.kubernetes.io/last-change-trigger-time: "2026-11-26T22:03:37Z"
+    creationTimestamp: "2026-11-25T23:37:13Z"
+    generateName: vitrine-
+    generation: 48
+    labels:
+      endpointslice.kubernetes.io/managed-by: endpointslice-controller.k8s.io
+      kubernetes.io/service-name: vitrine
+    managedFields:
+    - apiVersion: discovery.k8s.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:addressType: {}
+        f:endpoints: {}
+        f:metadata:
+          f:annotations:
+            .: {}
+            f:endpoints.kubernetes.io/last-change-trigger-time: {}
+          f:generateName: {}
+          f:labels:
+            .: {}
+            f:endpointslice.kubernetes.io/managed-by: {}
+            f:kubernetes.io/service-name: {}
+          f:ownerReferences:
+            .: {}
+            k:{"uid":"c0bfc850-8f3a-4fba-80db-9443fe7c7770"}: {}
+        f:ports: {}
+      manager: kube-controller-manager
+      operation: Update
+      time: "2026-11-26T22:03:37Z"
+    name: vitrine-7frpx
+    namespace: danilusilva-dev
+    ownerReferences:
+    - apiVersion: v1
+      blockOwnerDeletion: true
+      controller: true
+      kind: Service
+      name: vitrine
+      uid: c0bfc850-8f3a-4fba-80db-9443fe7c7770
+    resourceVersion: "15203698"
+    uid: 8c470421-1d94-4d97-aed0-808c54fb4b33
+  ports:
+  - name: ""
+    port: 8080
+    protocol: TCP
+kind: EndpointSliceList
+metadata:
+  resourceVersion: "15206585"

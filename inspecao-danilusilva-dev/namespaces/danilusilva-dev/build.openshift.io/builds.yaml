@@ -1,0 +1,364 @@
+---
+apiVersion: build.openshift.io/v1
+items:
+- apiVersion: build.openshift.io/v1
+  kind: Build
+  metadata:
+    annotations:
+      openshift.io/build-config.name: agenda
+      openshift.io/build.number: "1"
+      openshift.io/build.pod-name: agenda-1-build
+    creationTimestamp: "2026-11-25T23:15:49Z"
+    generation: 2
+    labels:
+      buildconfig: agenda
+      openshift.io/build-config.name: agenda
+      openshift.io/build.start-policy: Serial
+    managedFields:
+    - apiVersion: build.openshift.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:metadata:
+          f:annotations:
+            .: {}
+            f:openshift.io/build-config.name: {}
+            f:openshift.io/build.number: {}
+          f:labels:
+            .: {}
+            f:buildconfig: {}
+            f:openshift.io/build-config.name: {}
+            f:openshift.io/build.start-policy: {}
+          f:ownerReferences:
+            .: {}
+            k:{"uid":"f7fa889a-3d9e-49db-9bf1-3fb1fae20549"}: {}
+        f:spec:
+          f:output:
+            f:to: {}
+          f:serviceAccount: {}
+          f:source:
+            f:contextDir: {}
+            f:git:
+              .: {}
+              f:uri: {}
+            f:type: {}
+          f:strategy:
+            f:dockerStrategy:
+              .: {}
+              f:dockerfilePath: {}
+            f:type: {}
+          f:triggeredBy: {}
+        f:status:
+          f:conditions:
+            .: {}
+            k:{"type":"New"}:
+              .: {}
+              f:lastTransitionTime: {}
+              f:lastUpdateTime: {}
+              f:status: {}
+              f:type: {}
+          f:config: {}
+      manager: openshift-apiserver
+      operation: Update
+      time: "2026-11-25T23:15:49Z"
+    - apiVersion: build.openshift.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:metadata:
+          f:annotations:
+            f:openshift.io/build.pod-name: {}
+        f:spec:
+          f:output:
+            f:pushSecret: {}
+        f:status:
+          f:completionTimestamp: {}
+          f:duration: {}
+          f:outputDockerImageReference: {}
+          f:phase: {}
+          f:startTimestamp: {}
+      manager: openshift-controller-manager
+      operation: Update
+      time: "2026-11-25T23:23:05Z"
+    name: agenda-1
+    namespace: danilusilva-dev
+    ownerReferences:
+    - apiVersion: build.openshift.io/v1
+      controller: true
+      kind: BuildConfig
+      name: agenda
+      uid: f7fa889a-3d9e-49db-9bf1-3fb1fae20549
+    resourceVersion: "14532483"
+    uid: dfd23607-0228-4e93-b52d-0b0083dee690
+  spec:
+    nodeSelector: null
+    output:
+      pushSecret:
+        name: builder-dockercfg-mbplw
+      to:
+        kind: ImageStreamTag
+        name: agenda:v1
+    postCommit: {}
+    resources: {}
+    revision:
+      git:
+        author:
+          email: phximenes@gmail.com
+          name: Pedro Ximenes
+        commit: 392a235366e78ccd286afc317a82c5eaaac2176e
+        committer:
+          email: phximenes@gmail.com
+          name: Pedro Ximenes
+        message: Material de partida do laboratório final
+      type: Git
+    serviceAccount: builder
+    source:
+      contextDir: /
+      git:
+        uri: https://github.com/danilusilva/lab3-openshift-app.git
+      type: Git
+    strategy:
+      dockerStrategy:
+        dockerfilePath: Dockerfile
+      type: Docker
+    triggeredBy:
+    - message: Manually triggered
+  status:
+    completionTimestamp: "2026-11-25T23:23:04Z"
+    conditions:
+    - lastTransitionTime: "2026-11-25T23:22:28Z"
+      lastUpdateTime: "2026-11-25T23:22:28Z"
+      status: "False"
+      type: New
+    - lastTransitionTime: "2026-11-25T23:22:30Z"
+      lastUpdateTime: "2026-11-25T23:22:30Z"
+      status: "False"
+      type: Pending
+    - lastTransitionTime: "2026-11-25T23:23:05Z"
+      lastUpdateTime: "2026-11-25T23:23:05Z"
+      status: "False"
+      type: Running
+    - lastTransitionTime: "2026-11-25T23:23:05Z"
+      lastUpdateTime: "2026-11-25T23:23:05Z"
+      status: "True"
+      type: Complete
+    config:
+      kind: BuildConfig
+      name: agenda
+      namespace: danilusilva-dev
+    duration: 36000000000
+    output:
+      to:
+        imageDigest: sha256:202ea0f02ba1cd596c77c9652090273fb7a87ccf3db1ac43fdd73077441b5e2b
+    outputDockerImageReference: image-registry.openshift-image-registry.svc:5000/danilusilva-dev/agenda:v1
+    phase: Complete
+    stages:
+    - durationMilliseconds: 1502
+      name: FetchInputs
+      startTime: "2026-11-25T23:22:30Z"
+      steps:
+      - durationMilliseconds: 1502
+        name: FetchGitSource
+        startTime: "2026-11-25T23:22:30Z"
+    - durationMilliseconds: 21845
+      name: PullImages
+      startTime: "2026-11-25T23:22:35Z"
+      steps:
+      - durationMilliseconds: 21845
+        name: PullBaseImage
+        startTime: "2026-11-25T23:22:35Z"
+    - durationMilliseconds: 3214
+      name: Build
+      startTime: "2026-11-25T23:22:57Z"
+      steps:
+      - durationMilliseconds: 3214
+        name: DockerBuild
+        startTime: "2026-11-25T23:22:57Z"
+    - durationMilliseconds: 2556
+      name: PushImage
+      startTime: "2026-11-25T23:23:00Z"
+      steps:
+      - durationMilliseconds: 2556
+        name: PushDockerImage
+        startTime: "2026-11-25T23:23:00Z"
+    startTimestamp: "2026-11-25T23:22:28Z"
+- apiVersion: build.openshift.io/v1
+  kind: Build
+  metadata:
+    annotations:
+      openshift.io/build-config.name: agenda
+      openshift.io/build.number: "3"
+      openshift.io/build.pod-name: agenda-3-build
+    creationTimestamp: "2026-11-25T23:29:54Z"
+    generation: 2
+    labels:
+      buildconfig: agenda
+      openshift.io/build-config.name: agenda
+      openshift.io/build.start-policy: Serial
+    managedFields:
+    - apiVersion: build.openshift.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:metadata:
+          f:annotations:
+            .: {}
+            f:openshift.io/build-config.name: {}
+            f:openshift.io/build.number: {}
+          f:labels:
+            .: {}
+            f:buildconfig: {}
+            f:openshift.io/build-config.name: {}
+            f:openshift.io/build.start-policy: {}
+          f:ownerReferences:
+            .: {}
+            k:{"uid":"f7fa889a-3d9e-49db-9bf1-3fb1fae20549"}: {}
+        f:spec:
+          f:output:
+            f:to: {}
+          f:serviceAccount: {}
+          f:source:
+            f:contextDir: {}
+            f:git:
+              .: {}
+              f:uri: {}
+            f:type: {}
+          f:strategy:
+            f:dockerStrategy:
+              .: {}
+              f:dockerfilePath: {}
+            f:type: {}
+          f:triggeredBy: {}
+        f:status:
+          f:conditions:
+            .: {}
+            k:{"type":"New"}:
+              .: {}
+              f:lastTransitionTime: {}
+              f:lastUpdateTime: {}
+              f:status: {}
+              f:type: {}
+          f:config: {}
+      manager: openshift-apiserver
+      operation: Update
+      time: "2026-11-25T23:29:54Z"
+    - apiVersion: build.openshift.io/v1
+      fieldsType: FieldsV1
+      fieldsV1:
+        f:metadata:
+          f:annotations:
+            f:openshift.io/build.pod-name: {}
+        f:spec:
+          f:output:
+            f:pushSecret: {}
+        f:status:
+          f:completionTimestamp: {}
+          f:duration: {}
+          f:outputDockerImageReference: {}
+          f:phase: {}
+          f:startTimestamp: {}
+      manager: openshift-controller-manager
+      operation: Update
+      time: "2026-11-25T23:30:23Z"
+    name: agenda-3
+    namespace: danilusilva-dev
+    ownerReferences:
+    - apiVersion: build.openshift.io/v1
+      controller: true
+      kind: BuildConfig
+      name: agenda
+      uid: f7fa889a-3d9e-49db-9bf1-3fb1fae20549
+    resourceVersion: "14536695"
+    uid: 96b25c44-6cfe-43da-84ec-bc87febe91ce
+  spec:
+    nodeSelector: null
+    output:
+      pushSecret:
+        name: builder-dockercfg-mbplw
+      to:
+        kind: ImageStreamTag
+        name: agenda:v1
+    postCommit: {}
+    resources: {}
+    revision:
+      git:
+        author:
+          email: phximenes@gmail.com
+          name: Pedro Ximenes
+        commit: 392a235366e78ccd286afc317a82c5eaaac2176e
+        committer:
+          email: phximenes@gmail.com
+          name: Pedro Ximenes
+        message: Material de partida do laboratório final
+      type: Git
+    serviceAccount: builder
+    source:
+      contextDir: /
+      git:
+        uri: https://github.com/danilusilva/lab3-openshift-app.git
+      type: Git
+    strategy:
+      dockerStrategy:
+        dockerfilePath: Dockerfile
+      type: Docker
+    triggeredBy:
+    - message: Manually triggered
+  status:
+    completionTimestamp: "2026-11-25T23:30:23Z"
+    conditions:
+    - lastTransitionTime: "2026-11-25T23:29:54Z"
+      lastUpdateTime: "2026-11-25T23:29:54Z"
+      status: "False"
+      type: New
+    - lastTransitionTime: "2026-11-25T23:29:56Z"
+      lastUpdateTime: "2026-11-25T23:29:56Z"
+      status: "False"
+      type: Pending
+    - lastTransitionTime: "2026-11-25T23:30:23Z"
+      lastUpdateTime: "2026-11-25T23:30:23Z"
+      status: "False"
+      type: Running
+    - lastTransitionTime: "2026-11-25T23:30:23Z"
+      lastUpdateTime: "2026-11-25T23:30:23Z"
+      status: "True"
+      type: Complete
+    config:
+      kind: BuildConfig
+      name: agenda
+      namespace: danilusilva-dev
+    duration: 29000000000
+    output:
+      to:
+        imageDigest: sha256:b6e08a4e1b7520936e7f4a08a98ecec01f14bfaff68d01092c39715fe06017ff
+    outputDockerImageReference: image-registry.openshift-image-registry.svc:5000/danilusilva-dev/agenda:v1
+    phase: Complete
+    stages:
+    - durationMilliseconds: 816
+      name: FetchInputs
+      startTime: "2026-11-25T23:29:56Z"
+      steps:
+      - durationMilliseconds: 816
+        name: FetchGitSource
+        startTime: "2026-11-25T23:29:56Z"
+    - durationMilliseconds: 17399
+      name: PullImages
+      startTime: "2026-11-25T23:29:59Z"
+      steps:
+      - durationMilliseconds: 17399
+        name: PullBaseImage
+        startTime: "2026-11-25T23:29:59Z"
+    - durationMilliseconds: 3191
+      name: Build
+      startTime: "2026-11-25T23:30:17Z"
+      steps:
+      - durationMilliseconds: 3191
+        name: DockerBuild
+        startTime: "2026-11-25T23:30:17Z"
+    - durationMilliseconds: 330
+      name: PushImage
+      startTime: "2026-11-25T23:30:20Z"
+      steps:
+      - durationMilliseconds: 330
+        name: PushDockerImage
+        startTime: "2026-11-25T23:30:20Z"
+    startTimestamp: "2026-11-25T23:29:54Z"
+kind: BuildList
+metadata:
+  resourceVersion: "15206584"

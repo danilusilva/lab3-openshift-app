@@ -1,0 +1,846 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+	<link href="https://unpkg.com/bootstrap-table@1.17.1/dist/bootstrap-table.min.css" rel="stylesheet">
+
+    <title>Events</title>
+	<style type="text/css">
+      body * {
+       font-size: 12px!important;
+      }
+	  .text-overflow() {
+       overflow: hidden;
+	   text-overflow: ellipsis;
+	   white-space: nowrap;
+	  }
+      .truncated {
+        display: inline-block;
+        max-width: 200px;
+        .text-overflow();
+      }
+    </style>
+  </head>
+  <body>
+
+<table
+  id="events"
+  class="table table-bordered table-hover table-sm"
+  data-toggle="table"
+  data-search="true"
+  data-show-search-clear-button="true"
+  data-filter-control="true"
+  data-advanced-search="true"
+  data-id-table="advancedTable"
+  data-pagination="true"
+  data-page-size="100"
+  data-show-columns-toggle-all="true"
+  data-show-pagination-switch="true"
+  data-show-columns="true">
+  <thead>
+    <tr>
+      <th data-width="100" data-field="time" data-filter-control="input" data-sortable="true">Time</th>
+      <th data-width="200" data-field="namespace" data-filter-control="input" data-sortable="true">Namespace</th>
+      <th data-width="200" data-field="component" data-filter-control="input" data-sortable="true">Component</th>
+      <th data-width="200" data-field="relatedobject" data-filter-control="input" data-sortable="true">RelatedObject</th>
+      <th data-field="reason" data-filter-control="input">Reason</th>
+      <th data-field="message" data-filter-control="input" data-escape="true">Message</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:32 -0300 -03" title="First Seen: 00:00:00">19:03:32</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated"></p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-45tdv</p></td>
+      <td><p class="text-muted">Scheduled</p></td>
+      <td data-formatter="messageFormatter">Successfully assigned danilusilva-dev/vitrine-7cbb76cc4b-45tdv to cluster-riopomba</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:26 -0300 -03" title="First Seen: 00:00:00">19:03:26</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated"></p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-gplgs</p></td>
+      <td><p class="text-muted">Scheduled</p></td>
+      <td data-formatter="messageFormatter">Successfully assigned danilusilva-dev/vitrine-7cbb76cc4b-gplgs to cluster-riopomba</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:21 -0300 -03" title="First Seen: 00:00:00">19:03:21</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated"></p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-j8ss4</p></td>
+      <td><p class="text-muted">Scheduled</p></td>
+      <td data-formatter="messageFormatter">Successfully assigned danilusilva-dev/vitrine-7cbb76cc4b-j8ss4 to cluster-riopomba</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:55 -0300 -03" title="First Seen: 00:00:00">18:56:55</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated"></p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Scheduled</p></td>
+      <td data-formatter="messageFormatter">Successfully assigned danilusilva-dev/vitrine-58487f9c55-mpzz2 to cluster-riopomba</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:59 -0300 -03" title="First Seen: 00:00:00">18:56:59</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated"></p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Scheduled</p></td>
+      <td data-formatter="messageFormatter">Successfully assigned danilusilva-dev/vitrine-58487f9c55-vkjxl to cluster-riopomba</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 16:16:21 -0300 -03" title="First Seen: 21:01:13">16:16:21</time> <small>(x510)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-8drxc</p></td>
+      <td><p class="text-muted">Pulling</p></td>
+      <td data-formatter="messageFormatter">Pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:versao-antiga&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 16:16:23 -0300 -03" title="First Seen: 21:01:15">16:16:23</time> <small>(x510)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-8drxc</p></td>
+      <td><p class="text-danger">Failed</p></td>
+      <td data-formatter="messageFormatter">Failed to pull image &#34;registry.access.redhat.com/ubi9/nginx-126:versao-antiga&#34;: unable to pull image or OCI artifact: pull image err: initializing source docker://registry.access.redhat.com/ubi9/nginx-126:versao-antiga: reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest unknown; artifact err: image reference: get manifest from ref: create image source: reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest unknown</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 16:16:27 -0300 -03" title="First Seen: 21:01:14">16:16:27</time> <small>(x510)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-x48z5</p></td>
+      <td><p class="text-muted">Pulling</p></td>
+      <td data-formatter="messageFormatter">Pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:versao-antiga&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 16:16:29 -0300 -03" title="First Seen: 21:01:16">16:16:29</time> <small>(x508)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-x48z5</p></td>
+      <td><p class="text-danger">Failed</p></td>
+      <td data-formatter="messageFormatter">Failed to pull image &#34;registry.access.redhat.com/ubi9/nginx-126:versao-antiga&#34;: unable to pull image or OCI artifact: pull image err: initializing source docker://registry.access.redhat.com/ubi9/nginx-126:versao-antiga: reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest unknown; artifact err: image reference: get manifest from ref: create image source: reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest unknown</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 17:33:45 -0300 -03" title="First Seen: 21:15:24">17:33:45</time> <small>(x232)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-54ff7566c6-btrdc</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">(combined from similar events): Successfully pulled image &#34;registry.access.redhat.com/ubi9/httpd-24:latest&#34; in 2.064s (2.065s including waiting). Image size: 309686553 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:03:27 -0300 -03" title="First Seen: 21:14:44">18:03:27</time> <small>(x239)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-54ff7566c6-w4rzx</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">(combined from similar events): Successfully pulled image &#34;registry.access.redhat.com/ubi9/httpd-24:latest&#34; in 2.382s (2.382s including waiting). Image size: 309686553 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:21:23 -0300 -03" title="First Seen: 21:01:16">18:21:23</time> <small>(x535)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-rkct4</p></td>
+      <td><p class="text-muted">Pulling</p></td>
+      <td data-formatter="messageFormatter">Pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:versao-antiga&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:21:25 -0300 -03" title="First Seen: 21:01:17">18:21:25</time> <small>(x535)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-rkct4</p></td>
+      <td><p class="text-danger">Failed</p></td>
+      <td data-formatter="messageFormatter">Failed to pull image &#34;registry.access.redhat.com/ubi9/nginx-126:versao-antiga&#34;: unable to pull image or OCI artifact: pull image err: initializing source docker://registry.access.redhat.com/ubi9/nginx-126:versao-antiga: reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest unknown; artifact err: image reference: get manifest from ref: create image source: reading manifest versao-antiga in registry.access.redhat.com/ubi9/nginx-126: manifest unknown</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:51:25 -0300 -03" title="First Seen: 21:01:18">18:51:25</time> <small>(x12081)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-rkct4</p></td>
+      <td><p class="text-danger">Failed</p></td>
+      <td data-formatter="messageFormatter">Error: ImagePullBackOff</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:51:25 -0300 -03" title="First Seen: 21:01:16">18:51:25</time> <small>(x12089)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-8drxc</p></td>
+      <td><p class="text-danger">BackOff</p></td>
+      <td data-formatter="messageFormatter">Back-off pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:versao-antiga&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:51:25 -0300 -03" title="First Seen: 21:01:16">18:51:25</time> <small>(x12089)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-8drxc</p></td>
+      <td><p class="text-danger">Failed</p></td>
+      <td data-formatter="messageFormatter">Error: ImagePullBackOff</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:51:25 -0300 -03" title="First Seen: 21:01:18">18:51:25</time> <small>(x12081)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-rkct4</p></td>
+      <td><p class="text-danger">BackOff</p></td>
+      <td data-formatter="messageFormatter">Back-off pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:versao-antiga&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:51:27 -0300 -03" title="First Seen: 21:01:17">18:51:27</time> <small>(x12071)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-x48z5</p></td>
+      <td><p class="text-danger">BackOff</p></td>
+      <td data-formatter="messageFormatter">Back-off pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:versao-antiga&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:51:27 -0300 -03" title="First Seen: 21:01:17">18:51:27</time> <small>(x12071)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-antiga-8465756594-x48z5</p></td>
+      <td><p class="text-danger">Failed</p></td>
+      <td data-formatter="messageFormatter">Error: ImagePullBackOff</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:52:36 -0300 -03" title="First Seen: 20:53:40">18:52:36</time> <small>(x261)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-54ff7566c6-btrdc</p></td>
+      <td><p class="text-muted">Pulling</p></td>
+      <td data-formatter="messageFormatter">Pulling image &#34;registry.access.redhat.com/ubi9/httpd-24:latest&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:53:38 -0300 -03" title="First Seen: 20:53:30">18:53:38</time> <small>(x1150)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-54ff7566c6-w4rzx</p></td>
+      <td><p class="text-danger">BackOff</p></td>
+      <td data-formatter="messageFormatter">Back-off restarting failed container vitrine in pod vitrine-54ff7566c6-w4rzx_danilusilva-dev(b9907f89-148d-4c21-920b-06045c92a428)</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:54:07 -0300 -03" title="First Seen: 20:53:46">18:54:07</time> <small>(x1153)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-54ff7566c6-btrdc</p></td>
+      <td><p class="text-danger">BackOff</p></td>
+      <td data-formatter="messageFormatter">Back-off restarting failed container vitrine in pod vitrine-54ff7566c6-btrdc_danilusilva-dev(2af73c79-18b6-4427-8b57-47b16972766f)</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:55:10 -0300 -03" title="First Seen: 20:53:26">18:55:10</time> <small>(x263)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-54ff7566c6-w4rzx</p></td>
+      <td><p class="text-muted">Pulling</p></td>
+      <td data-formatter="messageFormatter">Pulling image &#34;registry.access.redhat.com/ubi9/httpd-24:latest&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:55 -0300 -03" title="First Seen: 18:56:55">18:56:55</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-54ff7566c6</p></td>
+      <td><p class="text-muted">SuccessfulDelete</p></td>
+      <td data-formatter="messageFormatter">Deleted pod: vitrine-54ff7566c6-w4rzx</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:55 -0300 -03" title="First Seen: 18:56:55">18:56:55</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-58487f9c55</p></td>
+      <td><p class="text-muted">SuccessfulCreate</p></td>
+      <td data-formatter="messageFormatter">Created pod: vitrine-58487f9c55-mpzz2</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:55 -0300 -03" title="First Seen: 18:56:55">18:56:55</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">deployment-controller</p></td>
+      <td><p class="truncated">vitrine</p></td>
+      <td><p class="text-muted">ScalingReplicaSet</p></td>
+      <td data-formatter="messageFormatter">Scaled down replica set vitrine-54ff7566c6 from 2 to 1</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:55 -0300 -03" title="First Seen: 18:56:55">18:56:55</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">deployment-controller</p></td>
+      <td><p class="truncated">vitrine</p></td>
+      <td><p class="text-muted">ScalingReplicaSet</p></td>
+      <td data-formatter="messageFormatter">Scaled up replica set vitrine-58487f9c55 from 0 to 1</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:57 -0300 -03" title="First Seen: 18:56:57">18:56:57</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">multus</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">AddedInterface</p></td>
+      <td data-formatter="messageFormatter">Add eth0 [10.128.0.143/23] from ovn-kubernetes</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:59 -0300 -03" title="First Seen: 18:56:59">18:56:59</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.853s (1.853s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:59 -0300 -03" title="First Seen: 18:56:59">18:56:59</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-54ff7566c6</p></td>
+      <td><p class="text-muted">SuccessfulDelete</p></td>
+      <td data-formatter="messageFormatter">Deleted pod: vitrine-54ff7566c6-btrdc</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:59 -0300 -03" title="First Seen: 18:56:59">18:56:59</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">deployment-controller</p></td>
+      <td><p class="truncated">vitrine</p></td>
+      <td><p class="text-muted">ScalingReplicaSet</p></td>
+      <td data-formatter="messageFormatter">Scaled up replica set vitrine-58487f9c55 from 1 to 2</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:59 -0300 -03" title="First Seen: 18:56:59">18:56:59</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">deployment-controller</p></td>
+      <td><p class="truncated">vitrine</p></td>
+      <td><p class="text-muted">ScalingReplicaSet</p></td>
+      <td data-formatter="messageFormatter">Scaled down replica set vitrine-54ff7566c6 from 1 to 0</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:56:59 -0300 -03" title="First Seen: 18:56:59">18:56:59</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-58487f9c55</p></td>
+      <td><p class="text-muted">SuccessfulCreate</p></td>
+      <td data-formatter="messageFormatter">Created pod: vitrine-58487f9c55-vkjxl</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:57:01 -0300 -03" title="First Seen: 18:57:01">18:57:01</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">multus</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">AddedInterface</p></td>
+      <td data-formatter="messageFormatter">Add eth0 [10.128.0.144/23] from ovn-kubernetes</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:57:02 -0300 -03" title="First Seen: 18:57:02">18:57:02</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.546s (1.546s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:57:03 -0300 -03" title="First Seen: 18:57:03">18:57:03</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.731s (1.731s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:57:05 -0300 -03" title="First Seen: 18:57:05">18:57:05</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.418s (1.418s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:57:18 -0300 -03" title="First Seen: 18:57:18">18:57:18</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.537s (1.537s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:57:22 -0300 -03" title="First Seen: 18:57:22">18:57:22</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.569s (1.569s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:57:41 -0300 -03" title="First Seen: 18:57:41">18:57:41</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.452s (1.452s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:57:46 -0300 -03" title="First Seen: 18:57:46">18:57:46</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.585s (1.585s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:58:26 -0300 -03" title="First Seen: 18:58:26">18:58:26</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.888s (1.888s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:58:44 -0300 -03" title="First Seen: 18:58:44">18:58:44</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.758s (1.758s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:59:49 -0300 -03" title="First Seen: 18:56:59">18:59:49</time> <small>(x6)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Started</p></td>
+      <td data-formatter="messageFormatter">Container started</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:59:49 -0300 -03" title="First Seen: 18:56:59">18:59:49</time> <small>(x6)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Created</p></td>
+      <td data-formatter="messageFormatter">Container created</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 18:59:49 -0300 -03" title="First Seen: 18:59:49">18:59:49</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.696s (1.696s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:00:11 -0300 -03" title="First Seen: 19:00:11">19:00:11</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 2.1s (2.108s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:00:12 -0300 -03" title="First Seen: 18:57:03">19:00:12</time> <small>(x6)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Created</p></td>
+      <td data-formatter="messageFormatter">Container created</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:00:12 -0300 -03" title="First Seen: 18:57:03">19:00:12</time> <small>(x6)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Started</p></td>
+      <td data-formatter="messageFormatter">Container started</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:02:30 -0300 -03" title="First Seen: 18:56:57">19:02:30</time> <small>(x7)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Pulling</p></td>
+      <td data-formatter="messageFormatter">Pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:02:32 -0300 -03" title="First Seen: 19:02:32">19:02:32</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.985s (1.985s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:02:33 -0300 -03" title="First Seen: 18:57:02">19:02:33</time> <small>(x10)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-mpzz2</p></td>
+      <td><p class="text-danger">BackOff</p></td>
+      <td data-formatter="messageFormatter">Back-off restarting failed container vitrine in pod vitrine-58487f9c55-mpzz2_danilusilva-dev(942c9e77-b36a-4216-8149-309ff2cd0366)</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:02:53 -0300 -03" title="First Seen: 18:57:01">19:02:53</time> <small>(x7)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Pulling</p></td>
+      <td data-formatter="messageFormatter">Pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:02:55 -0300 -03" title="First Seen: 19:02:55">19:02:55</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.662s (1.662s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:02:55 -0300 -03" title="First Seen: 18:57:06">19:02:55</time> <small>(x10)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-58487f9c55-vkjxl</p></td>
+      <td><p class="text-danger">BackOff</p></td>
+      <td data-formatter="messageFormatter">Back-off restarting failed container vitrine in pod vitrine-58487f9c55-vkjxl_danilusilva-dev(6ce0922f-3aee-479a-9c24-eed160534606)</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:21 -0300 -03" title="First Seen: 19:03:21">19:03:21</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">deployment-controller</p></td>
+      <td><p class="truncated">vitrine</p></td>
+      <td><p class="text-muted">ScalingReplicaSet</p></td>
+      <td data-formatter="messageFormatter">Scaled up replica set vitrine-7cbb76cc4b from 0 to 1</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:21 -0300 -03" title="First Seen: 19:03:21">19:03:21</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-58487f9c55</p></td>
+      <td><p class="text-muted">SuccessfulDelete</p></td>
+      <td data-formatter="messageFormatter">Deleted pod: vitrine-58487f9c55-vkjxl</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:21 -0300 -03" title="First Seen: 19:03:21">19:03:21</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b</p></td>
+      <td><p class="text-muted">SuccessfulCreate</p></td>
+      <td data-formatter="messageFormatter">Created pod: vitrine-7cbb76cc4b-j8ss4</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:21 -0300 -03" title="First Seen: 19:03:21">19:03:21</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">deployment-controller</p></td>
+      <td><p class="truncated">vitrine</p></td>
+      <td><p class="text-muted">ScalingReplicaSet</p></td>
+      <td data-formatter="messageFormatter">Scaled down replica set vitrine-58487f9c55 from 2 to 1</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:23 -0300 -03" title="First Seen: 19:03:23">19:03:23</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-j8ss4</p></td>
+      <td><p class="text-muted">Pulling</p></td>
+      <td data-formatter="messageFormatter">Pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:23 -0300 -03" title="First Seen: 19:03:23">19:03:23</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">multus</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-j8ss4</p></td>
+      <td><p class="text-muted">AddedInterface</p></td>
+      <td data-formatter="messageFormatter">Add eth0 [10.128.0.153/23] from ovn-kubernetes</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:24 -0300 -03" title="First Seen: 19:03:24">19:03:24</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-j8ss4</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.644s (1.644s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:25 -0300 -03" title="First Seen: 19:03:25">19:03:25</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-j8ss4</p></td>
+      <td><p class="text-muted">Created</p></td>
+      <td data-formatter="messageFormatter">Container created</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:25 -0300 -03" title="First Seen: 19:03:25">19:03:25</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-j8ss4</p></td>
+      <td><p class="text-muted">Started</p></td>
+      <td data-formatter="messageFormatter">Container started</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:26 -0300 -03" title="First Seen: 19:03:26">19:03:26</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b</p></td>
+      <td><p class="text-muted">SuccessfulCreate</p></td>
+      <td data-formatter="messageFormatter">Created pod: vitrine-7cbb76cc4b-gplgs</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:26 -0300 -03" title="First Seen: 19:03:26">19:03:26</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">deployment-controller</p></td>
+      <td><p class="truncated">vitrine</p></td>
+      <td><p class="text-muted">ScalingReplicaSet</p></td>
+      <td data-formatter="messageFormatter">Scaled up replica set vitrine-7cbb76cc4b from 1 to 2</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:26 -0300 -03" title="First Seen: 19:03:26">19:03:26</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">deployment-controller</p></td>
+      <td><p class="truncated">vitrine</p></td>
+      <td><p class="text-muted">ScalingReplicaSet</p></td>
+      <td data-formatter="messageFormatter">Scaled down replica set vitrine-58487f9c55 from 1 to 0</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:26 -0300 -03" title="First Seen: 19:03:26">19:03:26</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-58487f9c55</p></td>
+      <td><p class="text-muted">SuccessfulDelete</p></td>
+      <td data-formatter="messageFormatter">Deleted pod: vitrine-58487f9c55-mpzz2</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:28 -0300 -03" title="First Seen: 19:03:28">19:03:28</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-gplgs</p></td>
+      <td><p class="text-muted">Pulling</p></td>
+      <td data-formatter="messageFormatter">Pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:28 -0300 -03" title="First Seen: 19:03:28">19:03:28</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">multus</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-gplgs</p></td>
+      <td><p class="text-muted">AddedInterface</p></td>
+      <td data-formatter="messageFormatter">Add eth0 [10.128.0.156/23] from ovn-kubernetes</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:30 -0300 -03" title="First Seen: 19:03:30">19:03:30</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-gplgs</p></td>
+      <td><p class="text-muted">Started</p></td>
+      <td data-formatter="messageFormatter">Container started</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:30 -0300 -03" title="First Seen: 19:03:30">19:03:30</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-gplgs</p></td>
+      <td><p class="text-muted">Created</p></td>
+      <td data-formatter="messageFormatter">Container created</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:30 -0300 -03" title="First Seen: 19:03:30">19:03:30</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-gplgs</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.563s (1.563s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:31 -0300 -03" title="First Seen: 19:03:31">19:03:31</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-595dbc7965</p></td>
+      <td><p class="text-muted">SuccessfulDelete</p></td>
+      <td data-formatter="messageFormatter">Deleted pod: vitrine-595dbc7965-wqmcl</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:31 -0300 -03" title="First Seen: 19:03:31">19:03:31</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">deployment-controller</p></td>
+      <td><p class="truncated">vitrine</p></td>
+      <td><p class="text-muted">ScalingReplicaSet</p></td>
+      <td data-formatter="messageFormatter">Scaled down replica set vitrine-595dbc7965 from 2 to 1</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:32 -0300 -03" title="First Seen: 19:03:32">19:03:32</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-595dbc7965-wqmcl</p></td>
+      <td><p class="text-danger">Killing</p></td>
+      <td data-formatter="messageFormatter">Stopping container vitrine</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:32 -0300 -03" title="First Seen: 19:03:32">19:03:32</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b</p></td>
+      <td><p class="text-muted">SuccessfulCreate</p></td>
+      <td data-formatter="messageFormatter">Created pod: vitrine-7cbb76cc4b-45tdv</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:33 -0300 -03" title="First Seen: 19:03:33">19:03:33</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">multus</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-45tdv</p></td>
+      <td><p class="text-muted">AddedInterface</p></td>
+      <td data-formatter="messageFormatter">Add eth0 [10.128.0.157/23] from ovn-kubernetes</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:33 -0300 -03" title="First Seen: 19:03:33">19:03:33</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-45tdv</p></td>
+      <td><p class="text-muted">Pulling</p></td>
+      <td data-formatter="messageFormatter">Pulling image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34;</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:35 -0300 -03" title="First Seen: 19:03:35">19:03:35</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-45tdv</p></td>
+      <td><p class="text-muted">Pulled</p></td>
+      <td data-formatter="messageFormatter">Successfully pulled image &#34;registry.access.redhat.com/ubi9/nginx-126:latest&#34; in 1.557s (1.557s including waiting). Image size: 339106241 bytes.</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:35 -0300 -03" title="First Seen: 19:03:35">19:03:35</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-45tdv</p></td>
+      <td><p class="text-muted">Created</p></td>
+      <td data-formatter="messageFormatter">Container created</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:35 -0300 -03" title="First Seen: 19:03:35">19:03:35</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-7cbb76cc4b-45tdv</p></td>
+      <td><p class="text-muted">Started</p></td>
+      <td data-formatter="messageFormatter">Container started</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:36 -0300 -03" title="First Seen: 19:03:36">19:03:36</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">replicaset-controller</p></td>
+      <td><p class="truncated">vitrine-595dbc7965</p></td>
+      <td><p class="text-muted">SuccessfulDelete</p></td>
+      <td data-formatter="messageFormatter">Deleted pod: vitrine-595dbc7965-888cs</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:36 -0300 -03" title="First Seen: 19:03:36">19:03:36</time></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">kubelet</p></td>
+      <td><p class="truncated">vitrine-595dbc7965-888cs</p></td>
+      <td><p class="text-danger">Killing</p></td>
+      <td data-formatter="messageFormatter">Stopping container vitrine</td>
+    </tr>
+    
+    <tr>
+      <td><time datetime="2026-11-26 19:03:36 -0300 -03" title="First Seen: 19:03:32">19:03:36</time> <small>(x2)</small></td>
+      <td><p class="truncated">danilusilva-dev</p></td>
+      <td><p class="truncated">deployment-controller</p></td>
+      <td><p class="truncated">vitrine</p></td>
+      <td><p class="text-muted">ScalingReplicaSet</p></td>
+      <td data-formatter="messageFormatter">(combined from similar events): Scaled down replica set vitrine-595dbc7965 from 1 to 0</td>
+    </tr>
+    
+  </tbody>
+</table>
+
+    
+    
+    <script src="https://code.jquery.com/jquery-3.3.1.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+
+    <script src="https://unpkg.com/bootstrap-table@1.17.1/dist/bootstrap-table.min.js" crossorigin="anonymous"></script>
+	<script src="https://unpkg.com/bootstrap-table@1.17.1/dist/extensions/toolbar/bootstrap-table-toolbar.min.js" crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/bootstrap-table@1.17.1/dist/extensions/filter-control/bootstrap-table-filter-control.min.js" crossorigin="anonymous"></script>
+
+	<script>
+	function messageFormatter(value, row) {
+    	return '<code>'+value+'</code>'
+  	}
+    $(function() {
+      $('#events').bootstrapTable()
+    })
+	</script>
+  </body>
+</html>
